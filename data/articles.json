@@ -1,21 +1,5 @@
 [
   {
-    "id": "d1a188965af9d94e",
-    "title": "Australia's Cleanaway agrees to $6.5 billion EQT takeover, shares surge",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ3BnTkYwbTF0X3R2ZUpDMy00Tk9ITWR6RjZlODdWWkdhQ0t5eVh1NWdlZmFxWVluT3hvSUZ4cHhJaTR1WEtZdU5NWEYtTk1rNVVvWU0xbXp2YjQ5ejliaHUwSEFYSDBocmc0X3lmNUN2SUVscVFSNF9XVF83VkVrVzVGdHhTQzA3dzhPU2liT1REY3dteWFaUENGWDRDMnBlZzltcTdzeFZ0T2dCUmdNRFowZEdmdjZNRl9veg?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-18T23:44:01+00:00",
-    "fetched_at": "2026-10-19T01:48:34.768334+00:00"
-  },
-  {
-    "id": "91d3eb0ecd494bd3",
-    "title": "Steel wire rod (mesh quality) domestic, exw Brazil, Reais/tonne",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS09MVVBYNjVBRF9fVFhfZTRhUl8zb1p0cS1JOFNhOXlubHFlaEE1aFEyeXVaSmFhQzhmVmstQU14ckU0NHpfNVZSaWxkbHVOUEw0VGdxWHNxSEVmSUZHekdBVVIwVFhVcDVaZGlUY2FrZzBWN2VYeU9YbHRGN3VObmlzX2ZnQ3M3N1RhcFIzMGJROTR2ZUxJTmJpSmpvU09KR3dqdEpHNExwVzQweU9mci1HWlBaNzNa?oc=5",
-    "source": "Fastmarkets",
-    "published": "2026-10-18T23:55:50+00:00",
-    "fetched_at": "2026-10-19T01:48:35.790199+00:00"
-  },
-  {
     "id": "ad67f899ab654f3d",
     "title": "Minnova вложит $53,4 млн в подготовку к запуску золотого рудника в Манитобе",
     "link": "https://www.steelland.ru/news/business/15847.html",
@@ -310,14 +294,6 @@
     "source": "Reuters — металлы",
     "published": "2026-10-19T11:43:19+00:00",
     "fetched_at": "2026-10-19T14:36:08.537923+00:00"
-  },
-  {
-    "id": "7df94e2fbc9831c1",
-    "title": "Ampol shares slump as maintenance work overshadows strong refining margins",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV0Rpb0dacldSOUZ3TG11d3VadnByc1JiamhHd1RwOUFNSTd6V29yN1FSVWtnaF9DT0V6VTFFOUFYQ2ZhZ0VsamgzVUZpQnZmbGlWWWdCc09lb1RDZ0stRU1VQzZuS3QzZjlGd3ducF9WclB0cndFYzBKcTdnRVZkYU5aZHBVZExDSmtQVEVXSWJ3N3hjNGNvT1NYR0N3VDAwWjVjaTdTS0NUaWt3WERoQ19NWTMxSlZnTFNFekVXeE0?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-18T23:32:00+00:00",
-    "fetched_at": "2026-10-19T14:36:08.537934+00:00"
   },
   {
     "id": "1111f6ebe6bb5b3f",
@@ -2200,14 +2176,6 @@
     "fetched_at": "2026-10-20T17:55:38.305251+00:00"
   },
   {
-    "id": "275a26c15aa67c38",
-    "title": "Jesse Eisenberg, Julianne Moore bring curtain down on London Film Festival with 'The Debut'",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOFZzc1dkU1NoWVZRU1k0NzJXZ2lIN3dNbDlvOE5iVERFNWNCQmJ0SWlBVDFoV19Ielo4Wm1uR1FfM2hvdTZXOFIzR2xHSkJKWlVCbmFNNFpnVlYxTUkxU21Wc0FKQVF4MkhLdXNQejNXYnRqTi11VzUtWkVlb2o5VFZpS2ltN0p6MHRNcFNUY0pOUXJLSDBwUjQtRWZJUFBvMmVDbHVsS2JkOWNlQ0pmb2Mza0M3aWhjOXQwRUJTRDJaTmpYa1Y1bWtwSDF6MWpEQjlMVQ?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-19T00:57:00+00:00",
-    "fetched_at": "2026-10-20T17:55:38.305258+00:00"
-  },
-  {
     "id": "27991d6963ae75df",
     "title": "Wall Street gains ground on healthcare stocks rally, oil retreat",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT2JsXzZ4YTVKcDJjNE9iTW42aU0wY0VOZXRtdDYxTzJTanBUOGZIT1FLSl9FVTNxQ1RpTVFSWHlsejgyR0Y1b3JQWXRlT0dEMjJPWWpXYlpfdFJQaHZKZG5KdUNMdW53NmlMd2RwUWJKWFB3dE9Xc2ZBbnRfalF3cWNzblhxTGJOTGlKYUh1a0FmWC1vaGQydWZXdTMzemJjSVg5NWZ0bw?oc=5",
@@ -3734,14 +3702,6 @@
     "source": "Reuters — металлы",
     "published": "2026-10-21T06:53:00+00:00",
     "fetched_at": "2026-10-21T22:15:10.552782+00:00"
-  },
-  {
-    "id": "df1fcc4c6dd26188",
-    "title": "Driver released after pickup truck kills 2, injures 10 at Kansas youth soccer game",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORTFmMkZQcENrbW9mcWRvQXo3TTVOMWZDVkdlWWVQZzdnTkJJS2xhMWItWHFXWnF6MzgyNmFsbEFvUGJKeGJzcXhPdHFJVkJORlNESm1fTnlYeFdGQkw2RkVVTkZrZHVSa3QyVllPMjU1bmJxcTZRX2pacThKMV9vWlRfXzQxQV8zSUVid0RpRzAxZVFJRGl6NERsR3NFbGlkN1dDb1FJbFdMMGpUbjU1a2pWQktFRmxHb1MxZVhaeEc?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-18T23:40:10+00:00",
-    "fetched_at": "2026-10-21T22:15:10.552797+00:00"
   },
   {
     "id": "18f83faa4589fb7e",
@@ -85310,5 +85270,109 @@
     "source": "SteelOrbis",
     "published": "2026-12-16T11:43:14+00:00",
     "fetched_at": "2026-12-17T23:26:59.318551+00:00"
+  },
+  {
+    "id": "f006cd09a595c2f3",
+    "title": "Юта одобрила проект Lilac Solutions по добыче лития на Большом Солёном озере",
+    "link": "https://www.steelland.ru/news/business/16643.html",
+    "source": "Steelland",
+    "published": "2026-12-18T02:38:14.084543+00:00",
+    "fetched_at": "2026-12-18T02:38:14.084558+00:00"
+  },
+  {
+    "id": "91016bdac8abc77e",
+    "title": "Виктор Таракановский: «Золотой век» российской золотодобычи",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQlhCYVhaM3pCTFYtSzhPY21ISEpIMEtDN3JVTG43SmZqMlU2NTMzLXhsMWJ5THJ3Q0Z4cmNodzY1Q1VUcHN1cE5IOUc3dXdqWHRVQ0FNaEZobm5pUEs3ZjlBUDRHQUdDZFdKVDFNWUZvbnJnZjRLYUsxRnRZOTQxQ3FVZjNpNWhHc0lNRWtsbGJHM19QX0YwUEpScFM5LTA?oc=5",
+    "source": "Prometall",
+    "published": "2026-10-19T07:00:00+00:00",
+    "fetched_at": "2026-12-18T02:38:15.643117+00:00"
+  },
+  {
+    "id": "b6ede703d8b15a7a",
+    "title": "Создан новый текстильный катализатор для очистки воздуха от угарного газа",
+    "link": "https://tass.ru/nauka/28430197",
+    "source": "ТАСС",
+    "published": "2026-12-18T02:16:54+00:00",
+    "fetched_at": "2026-12-18T02:38:25.739700+00:00"
+  },
+  {
+    "id": "a44539640c0b61bb",
+    "title": "20 систем автоматизации управления трамваями от Cognitive Pilot отправятся в Минск",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DQzRSek1iX0w3UDJQalA3VHNud0dpN1g3TzRpaC1weEp2X3VLV1NmOVkwMnlrQ3RlNzIxQUlqQzBXdml1RFpHclRUSWN2OUlPQV9sR2l6eHJsN3I3aWxnVlJDb2NEQWtiMGxiTjhB?oc=5",
+    "source": "Эксперт",
+    "published": "2026-11-10T08:00:00+00:00",
+    "fetched_at": "2026-12-18T02:38:26.204974+00:00"
+  },
+  {
+    "id": "b0600656e2fb7971",
+    "title": "EXCLUSIVE: Kazakhstan's Lavrentyev Group considered Raiffeisen Russia buy, document shows",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNFc1eENaNGprZEJPRTJRdTV2ZzVEMC1neVZaQjBleURTQ1dPVlBndzlZME5kb2ZFZWs1ZUlRbFZEWllMM2hTT3FTUjRFdFYxVTVpTWQ5b05WSjNxeHNyZVk4ZGdUYmpOVkZvRDRONXBEcjNxU2NFaUNDdGN4Rkw1QW1BNkdsX2t0c3FiZVJCdksyOXFFWHV6MnNrNWU0R3FZVXFLRmhiWG9GMVBnOEQ2MTEwQ3NRdEVSS3JXX3dWNXNVSlprQmwybw?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-17T18:41:39+00:00",
+    "fetched_at": "2026-12-18T02:38:35.330633+00:00"
+  },
+  {
+    "id": "648c33825155e742",
+    "title": "VIEW ECB raises rates for third time this year",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSXdHQnlIRFlHUzRUdmpkeWpSWUpBaW5LX21ZTzZ6NDk0amVKMXdBVXAteE1rMWk3STBsaXFFYVN4QU9MemZmdGhzaTVoRldNT2Y0aGZ0QVgwMXVfNWlIRVpoOE10aDRaOHIwLVdIRHQ4bUtYNmtvaWZ2NTQybVZybUhCTWVaalRLeHBJN1VQVzBaXzlYdFQzNw?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-17T13:42:03+00:00",
+    "fetched_at": "2026-12-18T02:38:35.330714+00:00"
+  },
+  {
+    "id": "6fe1da7f3d30a64e",
+    "title": "Heavy rains trigger landslide in Peru's Andes, killing at least 19",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVFZRVNWYzVhVkpxVWhvMWhvY2h5VGliNE1mbzh0Y0JyLWktSzI3V00xc3BtbXBNLXVjd0t0R280STc1QVhucVVHRW1BYXpFR1lXMkNkQW1jZkg0QUpJc25XVHh6NXVHXy1peV8yU2JvdThYZlN4SlFEb3JsN2Yzc2laN1l5ZUdBRkszeElmcFAtY3NHaTBHZkk0NVJtZ3JRMGdWMVpSTlI2Ukl3QVRkUWdCVTNVQmJGUkZDSkxEWGpOdw?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-18T00:54:31+00:00",
+    "fetched_at": "2026-12-18T02:38:35.330725+00:00"
+  },
+  {
+    "id": "35f7a1a3caab6851",
+    "title": "US import prices unexpectedly rise in November",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjRyVXJUdURyVmtMTUhldWtucy1EN2hRQ1FZS1RvUGVhNXBNU1pGQ1ZfM250eElkcmMxRjBBNGtwUVBBZlJoRGVlUGxpM0VRUHRXZEhMRkdoZUxaWWlmaFhQcV8tV0pVOWtWSDJYeWc2ZzBtTlFzV0xEYU1IMTJiV2dkelBLV244ZllucGZCWHRnR1hF?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-17T14:47:04+00:00",
+    "fetched_at": "2026-12-18T02:38:35.330742+00:00"
+  },
+  {
+    "id": "71ac3f7e4cc771bf",
+    "title": "Chipotle to remove nonstick cooking surface after online backlash",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdExPRjFDOXY1ZXktYmZab0ZlbWlDcUFVZm05V21OWHlhSTRUTUZkdE1CZGVtUWZnUkFQR2FzOUZzYUZzVTREWnljZGxJdVY0TW9CcndwM042SnphRm42cU15bzlLVWpNWk9xb3RUVzN4NEZZY0xBOURvRVgzWHg3OUZaRjQ0bUZTTlRrbFo4emFwUkY2Mm9GUGlPLXU3Q2FKcC04LWFraGlMWjFTVUZQazVCdUpTdk5JWE1VYUlB?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-14T21:19:37+00:00",
+    "fetched_at": "2026-12-18T02:38:35.330760+00:00"
+  },
+  {
+    "id": "2d530f44e6756b15",
+    "title": "Serbian explosives plant blast threatens already tight European TNT supply",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUk5PVFJfZTd6OWlQcFZrUWg2Z1VvU1Y4WFotLUJHVThaNVBRY3hveTBDR0NkMUFhQTdJajV5bUw5azlvZlpEVlBMeVpUcldDQTVRdDAzTEV2dG9LektJcEprcFZYcEVQNkNuUTdmaTNNYU9PZ3pHT1VpazdlWm1HYjdCN3JOemY0UjFLekVyQnE4alZxZGdiRTlKTEJ3MVhfRzNCVWV1ckVyb1VqN21BUXZOVGowcll1b1lNMGRYMmZJZGxnTGJPcjFYN3ZvczN4U0ln?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-14T17:11:20+00:00",
+    "fetched_at": "2026-12-18T02:38:35.330818+00:00"
+  },
+  {
+    "id": "149dab34b42135d9",
+    "title": "Tanker damaged off coast of Djibouti: UKMTO: Correction",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeExlWnIzX1Y2Z1lYRjlVUnlhOHRBZlh2SFRFWkx0YUQ3TWJtU3Nhc181WXVydy1WSVEyYmlkMVVtSUtOSGdLcGZ0emNfUTlfNHNfdmJBYlBINE4xMFVsZEZOZHdiVlctYXE2UXp4eXpUVGNVcllMajV0elBYUkpzUDdDUDZqeG4zakNOOEp1c3QwUkItZWNLSnRqVjE2bVVHaWRkSmhKRUcwSnQ4Ykg4SzhiZzFiLUc5QVZKdmlBMVJqOVE?oc=5",
+    "source": "Argus Media",
+    "published": "2026-12-17T23:44:55+00:00",
+    "fetched_at": "2026-12-18T02:38:36.893987+00:00"
+  },
+  {
+    "id": "f97a817584492801",
+    "title": "JSW Steel awards contracts for equipment supply for three expansion projects",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWZNVEFaSTNYNl95ejZpWEMwX0ZWZW9MWGNxdk9GcFVlTnF4LVo2dFQ0bVdIVm1zWXVfWXFIUHF0TW9GMUJEejh6cGJsS2xJcGFzQUttSnM0SEpXVDJueG9JTG42eE9Hemx2UTkxZ3dkQkNoYXFCMjJtWWFZbkdiaFl4MjZJVjBGRnNiazhib2ViM3UxTklFbzA4Q0luVTlVZjRfWTRHMV96Vjc5YnZkeld0eWQzb1U0NDYwODdGWThZZUs0YTdVY2RCSVFMX0RTQjJ4TQ?oc=5",
+    "source": "SteelOrbis",
+    "published": "2026-12-16T11:01:22+00:00",
+    "fetched_at": "2026-12-18T02:38:37.486506+00:00"
+  },
+  {
+    "id": "f8c64ba1db948170",
+    "title": "Пакистан ждет помощи России для возобновления работы металлургического завода в Карачи",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5bG01d3JqMFFYQjFvcjJQRWJJRVhvUlJSZ0VTdGtBWHlwTHJvOGhsb2NOSHZ4QmZ1Ul80VkEyekQ3VkdkMEtIQUZ6bHdpQdIBS0FVX3lxTE94RGk3b1BpSHJ3VXB1Uk8za1ZEelNyS0l2VmJxVlVJN2VNSno3X0Vla0FxR0hlWFgyUmtVSkJWSElTRVREOXUtZm9jdw?oc=5",
+    "source": "Металлургия РФ — общее",
+    "published": "2026-12-02T08:00:00+00:00",
+    "fetched_at": "2026-12-18T02:38:39.054159+00:00"
   }
 ]
