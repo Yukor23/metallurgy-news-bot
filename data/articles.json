@@ -1,141 +1,5 @@
 [
   {
-    "id": "1c1879ff2ec85390",
-    "title": "Rio Tinto предлагает повысить целевое вознаграждение CEO на 56%",
-    "link": "https://www.steelland.ru/news/business/15978.html",
-    "source": "Steelland",
-    "published": "2026-10-28T13:36:34.107401+00:00",
-    "fetched_at": "2026-10-28T13:36:34.107414+00:00"
-  },
-  {
-    "id": "fa1804eb7df7e00a",
-    "title": "Deep Sea Minerals планирует листинг в США на фоне подготовки первой морской аренды",
-    "link": "https://www.steelland.ru/news/business/15977.html",
-    "source": "Steelland",
-    "published": "2026-10-28T13:36:34.107428+00:00",
-    "fetched_at": "2026-10-28T13:36:34.107431+00:00"
-  },
-  {
-    "id": "0f9f96e76fa7eef4",
-    "title": "Этот завод состоит из пикселей. Но задачи в нём настоящие!",
-    "link": "https://www.steelland.ru/news/business/15976.html",
-    "source": "Steelland",
-    "published": "2026-10-28T13:36:34.107441+00:00",
-    "fetched_at": "2026-10-28T13:36:34.107443+00:00"
-  },
-  {
-    "id": "45fc9bb21a629518",
-    "title": "Отпуск у моря. Более 300 сотрудников Группы ММК отдохнули по льготным путёвкам в спа-отеле «Ливадийский» в Ялте с июля по октябрь. В 2027 году планируется выделить более 1 000 таких путёвок",
-    "link": "https://www.steelland.ru/news/business/15975.html",
-    "source": "Steelland",
-    "published": "2026-10-28T13:36:34.107454+00:00",
-    "fetched_at": "2026-10-28T13:36:34.107456+00:00"
-  },
-  {
-    "id": "6b2de51586dcebc6",
-    "title": "Импорт стали в США в сентябре снизился на 2,9%",
-    "link": "https://www.steelland.ru/news/business/15974.html",
-    "source": "Steelland",
-    "published": "2026-10-28T13:36:34.107464+00:00",
-    "fetched_at": "2026-10-28T13:36:34.107466+00:00"
-  },
-  {
-    "id": "dc95c0945105a6c6",
-    "title": "В «Огнеупоре» внедряют автоматический контроль выбросов",
-    "link": "https://www.steelland.ru/news/business/15973.html",
-    "source": "Steelland",
-    "published": "2026-10-28T13:36:34.107473+00:00",
-    "fetched_at": "2026-10-28T13:36:34.107475+00:00"
-  },
-  {
-    "id": "0348d9102868430b",
-    "title": "BIM-технологии: все участники проекта в одной цифровой модели",
-    "link": "https://www.steelland.ru/news/business/15972.html",
-    "source": "Steelland",
-    "published": "2026-10-28T13:36:34.107482+00:00",
-    "fetched_at": "2026-10-28T13:36:34.107484+00:00"
-  },
-  {
-    "id": "839e8c645d360bdd",
-    "title": "Сегодня в фоторубрике показываем моменты экскурсии для гостей на канатном производстве «Северстали»!",
-    "link": "https://www.steelland.ru/news/business/15971.html",
-    "source": "Steelland",
-    "published": "2026-10-28T13:36:34.107497+00:00",
-    "fetched_at": "2026-10-28T13:36:34.107499+00:00"
-  },
-  {
-    "id": "aec52eef093dd855",
-    "title": "Транзит по Севморпути в 2026 году обновит рекорд - Комментарии к новостям",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aUWhDRzd2SEF1SEw5XzdNc3gzOWV4MHFWeUNBWDQxMm05M24tWW91a1lXOGUxTDFKaVo1Q3ljTGdpTm5QX0ZFcHJIUjhYTzdKRTl5Y1BlM3c3aER2bjF3UVJn?oc=5",
-    "source": "Металлоснабжение и сбыт",
-    "published": "2026-10-28T13:13:00+00:00",
-    "fetched_at": "2026-10-28T13:36:34.603477+00:00"
-  },
-  {
-    "id": "9890e9950106bdce",
-    "title": "Студенческая практика в «СЛТ»: две недели в инжиниринговой компании - Комментарии к новостям",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zX1lBUXFHRUNXTzBXZ3dMbEtObzFMWjlTeEhxRnR3UEhtN2hzSGNTdEJhUG9RUUtTUTVPbkVQUjM0RFpkeTM5dDdlMHhTb0tvVk5aLXhMZ0M0TXh4WWQ2VjN3?oc=5",
-    "source": "Металлоснабжение и сбыт",
-    "published": "2026-10-28T12:04:00+00:00",
-    "fetched_at": "2026-10-28T13:36:34.603488+00:00"
-  },
-  {
-    "id": "bd9dc3bbed0c75c3",
-    "title": "СинТЗ отмечен наградой губернатора за системный подход к охране труда - Комментарии к новостям",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EMklfLVcxeFE4VnhTZjd4Z3kzSGY2M0VxdkFSOE1KUnhPbHNCLVEwcTlybHFHUzlFLXU3amk4OFBGSHl0aDdCV3h1a09yWU9lalZYYW5PSDBySjlxMHBJYnRR?oc=5",
-    "source": "Металлоснабжение и сбыт",
-    "published": "2026-10-28T13:11:00+00:00",
-    "fetched_at": "2026-10-28T13:36:34.603506+00:00"
-  },
-  {
-    "id": "06a4c4ba9c4dd09e",
-    "title": "ПАО «Русолово» провело осенний Технический совет",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZTNLWkFqdkItR2NBT3dfMzVMbTlHU2wtT3lfMVAxLU1lVGRZcGpoLVhCZ3VxdjJ0VXlDU3FraHNLdDJCOVhya2x2dldrOUJLWm1mR2JGRnNKVHYybmFGVGFtV3o5d3BZVmpsRUM1SDBLYlpYamEtaTg0NzRrWGJfcVJ2NmtyMFJKNjVV?oc=5",
-    "source": "Prometall",
-    "published": "2026-10-28T12:49:09+00:00",
-    "fetched_at": "2026-10-28T13:36:35.508167+00:00"
-  },
-  {
-    "id": "72b8316510fec1fe",
-    "title": "VK впервые раскрыла выручку мессенджера Max",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Wa3liZnpGeUVZUHh1dDNJak5WWDJJcm1zSnplWU42Y2N2VjJXSHVSZ1IwN2pKeU1lME9Wc3huVlB2SU1peEIwRnM4TVJ2M0dHcDdORk1RRk5KeUFkSGlVOGFZYlFSOFhsYW9pUDlNb19zTHlfWllv?oc=5",
-    "source": "Эксперт",
-    "published": "2026-10-28T12:59:00+00:00",
-    "fetched_at": "2026-10-28T13:36:42.630512+00:00"
-  },
-  {
-    "id": "1412a440e8d277b6",
-    "title": "COMMENTARY: Boosting Western supply of refined critical metals means de-risking investment. But how?",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPLUhKSEMycmlfeVV1akxmZmpOdzNHWEtzVFdSSm9QM21TZ09fYnVtaFZsVFhJbDRnd1dMRmxNeUZVbXJMNkNvNGY1V29RU3J3a1BaTDRIWkJmazBkY1ZYM0hnUHhTSkNSOVhfU21Oc2RMWjROSUFUU0VPUzIteGpjNWNScGQ1N0I3eENDdkdtNFQ0TVJSNHJqa2VYMDlia3B3aDV1Wkp2QjJqUVVpZjBYc0RzMmRXMXJacTc5Smd1TTdHclNBa0U3RGlOdmFlZVRVU1FQMTVFa0xEeFJMMk15M1Bn?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T12:06:43+00:00",
-    "fetched_at": "2026-10-28T13:36:52.386308+00:00"
-  },
-  {
-    "id": "7d7f315b8bf8e8b7",
-    "title": "Indian miner Vedanta on track to eliminate net debt by December-end, CEO says",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMTFEOXI4eS1PdzJQR3dHOG91dk9SbGlXaDBFZk4wTGF4VmZneWgzUE1XXzNnNEVDY0NUMmw1a1hhb0pCWG53TFowd25PYWVEV0RpaE1VcWFCYVpIZGFCeTRjQnRLbWtIM0NVdHBDNjIyclB1R0V5VG9WdFp1VElQaGtkU2tYYmZVQ0lTRFQtYXJjRldwLVJfOTV3cWI4bm5KM1kyb1h3N25hRzYtLW0zNmJpUHhaM2dqMWwweA?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T13:02:55+00:00",
-    "fetched_at": "2026-10-28T13:36:52.386460+00:00"
-  },
-  {
-    "id": "45e1c50855cc2118",
-    "title": "India's Adperma to start up phenol/acetone plant in Dec",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdFgzallFcUV6N2EtZmxyT2ZXNGtvaFlWS1RzamVOdE85SmVqdUlMNFRxMGFzVFY5UHJtS3ctQjc0dzF6WGU2UEZQQ0JPZjVidUxuZElQZlhoa2tuRE81WnQyS0o5S2JjbllTaS1wZkVPLWxBUUlFRnlfcUZ1eExlMTBOY0p1dGplZlZ3WTQ5NndGQjJrYXF6bTRDbmNDZks0aEFtbTBLSGRWMk01SHZvSkl2bzNGMVNWbDRueDNfcDdOTDVsc2c?oc=5",
-    "source": "Argus Media",
-    "published": "2026-10-28T12:17:33+00:00",
-    "fetched_at": "2026-10-28T13:36:53.985701+00:00"
-  },
-  {
-    "id": "ae24f55a0818314d",
-    "title": "Украина вместо НПЗ начала атаковать металлургические заводы России",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcUFTUTI4SGE0XzFUS2VINmdSRzJUWkVyeHo1cDhaNC1SQ2EtTVFNa2kxQk1SOU5xQmlBRzM4ZWNvR2VRZ1NiT2FhaWdITld0aWg5VEJmTURDUnZwN2Y1SzJYdzlaZV9nbWRkd0hYQTBMQ1Z5dXZ4bG8wU0Rkcll4ZDdtbkZlQ1ZPdWlZUFZnbkxjXzl4LVUtNDlBSC0xdlltUHY0ZzUycVFRSnZmajE0Yks5SFgtUUk?oc=5",
-    "source": "Металлургия РФ — общее",
-    "published": "2026-10-28T12:54:19+00:00",
-    "fetched_at": "2026-10-28T13:36:56.293287+00:00"
-  },
-  {
     "id": "2088908de7a3dd63",
     "title": "В Бразилии изучают проект первой морской добычи калийных солей",
     "link": "https://www.steelland.ru/news/business/15982.html",
@@ -168,46 +32,6 @@
     "fetched_at": "2026-10-28T19:06:38.379150+00:00"
   },
   {
-    "id": "44c176a2f73b5c39",
-    "title": "ОСК передала заказчику шестой сухогруз за месяц",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkWWZVNDkwSmprM2NSYmNCQm95YWxrZVZMV3ZHdXUxUkRlZEwzVmlPYzJUY0tqdF9Jb3N2amc1RkpKMTY3NE1FZFFxbGJCNS04NjdTb3NQb3VXQQ?oc=5",
-    "source": "MetalDaily",
-    "published": "2026-10-28T14:32:12+00:00",
-    "fetched_at": "2026-10-28T19:06:39.272116+00:00"
-  },
-  {
-    "id": "a5bdfafaf1ec9208",
-    "title": "В холдинге ”СТАН” модернизировали станцию фильтрации СОЖ для станков",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zVWJFVGh3cHZ5UlFrdnV0TTh0emFhN09sdzUxWjR6YmJwQ1htLVF3RFl5anlVejk1M25ZZjV2bHpZNzRCdlJZMW95Y3I0UFZqR3VBRk4wdmhiUQ?oc=5",
-    "source": "MetalDaily",
-    "published": "2026-10-28T14:32:15+00:00",
-    "fetched_at": "2026-10-28T19:06:39.272238+00:00"
-  },
-  {
-    "id": "0ef1631bebe6802c",
-    "title": "В прокат вышел фильм «Меня пожирает собственная кровать»",
-    "link": "https://www.kommersant.ru/doc/9063086",
-    "source": "Коммерсантъ",
-    "published": "2026-10-28T15:48:07+00:00",
-    "fetched_at": "2026-10-28T19:06:42.691592+00:00"
-  },
-  {
-    "id": "8b6e34cc40698889",
-    "title": "Почему Ельцин и Гайдар выбрали шоковую терапию в ходе ценовой реформы 1991-1992 гг. | Эксперт",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdWoza1dtOS1GUnhOR2VXMjE5eGoxeEl0cVJ6V09fd2JWSHBVdlJwVk9PeUR5ZHEtYVhZbC1yWExPaFp3Z3J6aUFBNW1qQWFUdkxXdFBvbXF1U2pSalBCQkQ0dUpBd1dobjdLYmNoVFpDUEdET1E5V2ZfcWJxRk1nM2NkNWpaeVFs?oc=5",
-    "source": "Эксперт",
-    "published": "2026-10-28T17:05:32+00:00",
-    "fetched_at": "2026-10-28T19:06:47.434264+00:00"
-  },
-  {
-    "id": "15f2fb159d3d195f",
-    "title": "Число погибших при столкновении поездов в Испании выросло до 68",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXJCLVZiRUJ5WmdBYjBCQ2ZtdW5qWmhSeHNXSnhuOHdXem1rX0UyemtpOUllZ3ZXVnU4M01aUFVsT3BIX201MUZHMmswNzVvdTNhYWpvUkF3b2F1ZU1nRnVLS2laTEhoMjZYRkZqeDRVcTZhNzRGVjhsaGx2R0dvSDlBQmtoN2ZrQWs4RFVSMjR5UU0?oc=5",
-    "source": "Эксперт",
-    "published": "2026-10-28T15:47:00+00:00",
-    "fetched_at": "2026-10-28T19:06:47.434280+00:00"
-  },
-  {
     "id": "491b4d29bc5f76d6",
     "title": "Можно ли на рынке газа создать аналог ОПЕК+ | Эксперт",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lTkVGM3RPN1VqU0s4NjhfaEQwUmk1aDhoYms4THNkMkF0cUNRaDRMazJTSE1sbjlaZEU5TmN6SFV3aFJtY2thZmNrVkU3dnI1ckFYV3RSZWhqcWlJdk1xd0dJZFl3am84dF9jZHVBNA?oc=5",
@@ -216,116 +40,12 @@
     "fetched_at": "2026-10-28T19:06:47.434318+00:00"
   },
   {
-    "id": "84d6426007130c75",
-    "title": "Выступление Владимира Путина на форуме «Россия — Африка». Главное | Эксперт",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUpoRWZNWVlJUl9Gck1SNHN4WFJrYkZRVEZtTF80a0xPLUwxNXE2TWdXZjcyVzNJR09XUUZkRDFJT3VvYjNJOWJZeDAzVGxUOHNXRlRKSUwxYUJNQ1loVVB1YlE5SlFyakM0Q3VVS0tIM0ViVFh2Q1BycktoTXIwVzJZU1h6SzA?oc=5",
-    "source": "Эксперт",
-    "published": "2026-10-28T14:10:00+00:00",
-    "fetched_at": "2026-10-28T19:06:47.434331+00:00"
-  },
-  {
-    "id": "e928453d6df13f74",
-    "title": "Можно ли сократить упаковку на маркетплейсах | Эксперт",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYaXphS05IaEtNUEtvWWRSeHNldHdVT1RaV3ROWVE0VEN1OGJ5QkVCMGx4dWk4bEJHRmM4cS1pUTdiUm1lenNyNXpmX3JVRWFVa0wtUGpxVDN1dnhINm1icVZ0aW5JM0l4bk0wWlllRQ?oc=5",
-    "source": "Эксперт",
-    "published": "2026-10-28T17:21:54+00:00",
-    "fetched_at": "2026-10-28T19:06:47.434349+00:00"
-  },
-  {
-    "id": "1a7ace28f7fcf2c5",
-    "title": "Canada reports limited progress in trade talks with US",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObkVGYXBiWnNCZDFyNVRMSjNnZG5xRENTUDkzbk04SVdRV3d5LVZFbkxRR2FVSGt5MnhUYkZSVWtBNzJBclcxZ3FacC1JTUpMTExLQU9USDhTTjY3aWwyTWNpSlRMUy1FLURMQkpYalZXdl9qS2RFdHQ0Tm9XaWdjU2pqSTNOQ2U5WDU1OXUyaVZYcG1LMkl6UmRJZ0M?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T16:03:09+00:00",
-    "fetched_at": "2026-10-28T19:06:57.191341+00:00"
-  },
-  {
-    "id": "75190ee6bf00f8d2",
-    "title": "World Bank sees commodity prices up 23% in 2026 due to Middle East war, other shocks",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMTJhV1NKSG4wRUJLZHpFdGRjTmdWM2VxWGhRQVFCa0Q2NGhKMHVEMEYtQU5jVTRpTnA5VWRXQWlRQ01rUE9MVF9FbEtLd1IxcTA2MGVvYTNfUFpnaGVwWEttRkJoUjYyLTFqZ2lrUUdJdTVqNEhqdFgyV0ZzR3JjOXFKZ0VHUUFXYzVsRnIwZGRZVG5UNHh3anhMZzRoanVUUjRySEpINGlpeXY2VC1YOFJxblVGRklIZi1ERXJB?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T13:37:28+00:00",
-    "fetched_at": "2026-10-28T19:06:57.191362+00:00"
-  },
-  {
-    "id": "7520a34ab8140f64",
-    "title": "Diageo's Indian unit posts lower quarterly profit on weak sales of lower-priced brands",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbmUtNVVBTDB6M3RRei1XTFNaTFU1ZUhrLVdneDlQdDBMZGlUdm44c0U2WGh5RnRzTkhsUlJZbDdTWFpvWjZLSXV5WC1LNGk1ZVo4S3dmVk1qc2ptWnZBOUhQS09jWFRVU285cFBKVHNtZEhmS2l1Tk5TZHE2elVfQVNWb3Vnc25jSmJ6YXNmSlI1REV4Ni1rVC01VXVGR0pkZ21WMzR4MFZndkdCdGNpRVN6cUxQMUh6ckQtSnd2VE1uelhLZXc?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T13:20:43+00:00",
-    "fetched_at": "2026-10-28T19:06:57.191486+00:00"
-  },
-  {
-    "id": "147fd02ffc17f77c",
-    "title": "India markets regulator weighs domestic AI model for securities trading, chairman says",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeXZ5eDY4d1U2WWVRVDFIbHJhc1ROWjVzVHZqSGZLZlg0RjJ4NTNCVTAyVHJBSFkwbXE1OHlqV2dhR2QtTTZULTF5SmFZd00waDhjTTFENTZldjhWYTE2ai1XNXpSeWJGdG5SQUdJdGFITk1aZWZabUcyUU1lUE5iNzQwcE1QMl81c1lqZ3czaWlUWkhaU3d2THBUbExjTmxxZlFvRkwyYldZX1N2eTdwUFVEQ0RCeDJKY3hIb082d0s5Zw?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T16:22:08+00:00",
-    "fetched_at": "2026-10-28T19:06:57.191509+00:00"
-  },
-  {
-    "id": "d9dd9f66ced75e22",
-    "title": "UK's Healey offers faster grid access for key data centres in AI push",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUVp3cTR2NVA1UUxJUGNYWmRBVXhNNkY4Mm5uN09mNEdteTM4bGZ6LWgtUEY0eTdzU1NzUlF3eXp5YjNFMHNDVnAzUzI1YmR1ZHJvWGVFYXZUcTh0NGVISWV1QnJKUUJPdkRUTWtuQk5KWmt3anJab3g1N0lkWU83NV9CX3l0dUNiTmxsTGRJSHROVjlXanB2Z2FMc0N2WlNRQ2lfYTdJUUpJbnlxWng2eFBBa3hDQQ?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T16:32:22+00:00",
-    "fetched_at": "2026-10-28T19:06:57.191656+00:00"
-  },
-  {
-    "id": "1bf5f646c996d3a9",
-    "title": "Nevada caught between AI job growth and job losses",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTVF1SXJGdUFXOTE0REU0QU95Zm44ckxxMzRZSXVPakNTQkFFcjVKMHUtcWdSODFzeTRST2U3SHZWRWxSUjJGUUVRdUoxLUVNWHRKUFlxUktKOUhGdGo2SjM5VVJPUk5LbXNjcW5QbGcwM3diaDV0c05OV3BQS1hwSjJB?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T15:29:13+00:00",
-    "fetched_at": "2026-10-28T19:06:57.191696+00:00"
-  },
-  {
-    "id": "4ec1a06d4e0a14c1",
-    "title": "NAIC Policy & Private Credit Update: Key Market and Regulatory Developments",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb1lYeDl2WUx5cnNjd2NhZTE2Rjk0aFBRZi1LQ0FrQ3laNWpBdGI2ZkNxbWk0SWFtQ0JRcnhmSEtxVzR4N1JtR1p3Wm9yTWJGM2xrT3I0SGdRRXNBeTR6RkZyT2F3SkpoV3MxeXdJSHgzU21zMDRCTzF6dl9jX21jMGNwdHQ3T1Z1bGdQdE1lcjdoUzlINW5KYzliQWZTZFp3QUd6MGVuX3hVdzc4bVdFWi1vRTkybDVQdFpFcDlBQXVkY1FGeGdnRTNVM3dCZkRJMldIbHk1Um4?oc=5",
-    "source": "S&P Global",
-    "published": "2026-10-28T13:25:43+00:00",
-    "fetched_at": "2026-10-28T19:06:57.698699+00:00"
-  },
-  {
     "id": "deb398f84cf82076",
     "title": "Fed holds rate steady, awaits more data",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNE1GVExFYUpId0Noc0NmbGtuYlRIRjNXRXUyWk83c0tVcVE0c2JnbEdKR211QTJvM1lSYWlhbnY1ZWlwNjVsdEFKTUpEb0dEVkl1YjJRb1UySlBHdnkyMHFzb0xZcW5WaXExcklTS2M5RFMzTEtPOVV3Mmk2RTJULUpTMHhMLWdXSUhSQW1GY2cxTjlpcDRrYjI1SzA0Z21rUGlnbEVVWGZ4Uy1YcGhR?oc=5",
     "source": "Argus Media",
     "published": "2026-10-28T18:22:26+00:00",
     "fetched_at": "2026-10-28T19:06:58.841535+00:00"
-  },
-  {
-    "id": "441ea8b9fd171911",
-    "title": "Q&A: Guardian Metal on tungsten goals, challenges",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcktrZDE2MnVzNU9KWE9xZ05NZmlRa2QyMHU1alBxRmY0dlVSMW00eU1NQWNIMWh0TUxuRWZ6ZnZwR0VjZENQR0FCdTluRWljbW9NanpXb0s4Z1dpVVZ1M1NPcjBaRXpUM3d4Zi1kOXdUbHNCNXJ0dTBmWUdTQllPamhlR0ZTbVNyMnFnV2pWR0Z1TXU5emlvLU1nUFQxUmpWdjdEZER6OVJjUXU4NjRFUHUtN3luQzg4SlFR?oc=5",
-    "source": "Argus Media",
-    "published": "2026-10-28T16:06:42+00:00",
-    "fetched_at": "2026-10-28T19:06:58.841550+00:00"
-  },
-  {
-    "id": "fe9faa19e69940ec",
-    "title": "Incoming British Columbia govt questions oil tanker ban",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLW1MQlFFang3ODJfLVREZl9RZ2o4YndBa0V1SU16XzRYd3V2MVR4RU9iYzI1MVBwTmFEX1RqZHMwbmJGLWh5YW9IZXVHVUVVWVNKal8xb3IzVklMNE9nV1hkNnE4YVRvSWJIMG10THhQTGxQZW5ZS3RTZHotWktUWnZ4SG5vX3E1di1kOWlqU0U4SWdRdnR0R2J0cW9adEFINFNUclhtZkJXbzA5cWNUSXV1NlhHYzBacTFVT2x4dzRuTUNzeUE?oc=5",
-    "source": "Argus Media",
-    "published": "2026-10-28T15:51:59+00:00",
-    "fetched_at": "2026-10-28T19:06:58.841579+00:00"
-  },
-  {
-    "id": "0cbd4bc2a340ef55",
-    "title": "Another vessel loads with granular urea in Mideast Gulf",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUktZem5nc0RRVUpBckNscENjNHA4QTFadmJsZEhtalpuRl9NdkhVWE1jZ2JacllmR0xVTTVQb0JqQVJIR051TGluTmRMMnB3VEtEMEZXUFl2QjZ5MHVySjBMbW5IS1h0M3ZwbU80MjFZTjJjdTA4bDRGdWFNdjJqZVVmUkgzeC1NS1NKOUNMcHFINVJWX0VXam5YUmE3WkFpbm1ZTUt0aWI1T21td0k5RFlDb2FacnNRY1dGOFZucHgyM2syY1E?oc=5",
-    "source": "Argus Media",
-    "published": "2026-10-28T15:01:41+00:00",
-    "fetched_at": "2026-10-28T19:06:58.841596+00:00"
-  },
-  {
-    "id": "b4f80c0f02652cbc",
-    "title": "Украина сменила цели дальнобойных ударов и бьет по металлургическим гигантам России вместо НПЗ",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOalhqeVo0Z1BHYXVrOXVkMHhzcXowUWk3NmFiZFRjWU5tUlpkeUJ3VXJaZ3JpWTZ1djJVZFhnb0piRm8tb0FFeGxYOVk3eF93OXFwSE5NOHR4aWpZdjlZTEZRMXBNOU1TempZN2hSN2VoUnlTT01uM3R0T3QtRmRMb3E3Tm1qNGgzM3JzeHRJUHd0YWdQZmFXLUtsb3JSdEw1cFBwczNOU0xvTkJvYTBxX1FFd25WMkl3MlBFeVZsSGs4UQ?oc=5",
-    "source": "Металлургия РФ — общее",
-    "published": "2026-10-28T15:36:23+00:00",
-    "fetched_at": "2026-10-28T19:07:00.611081+00:00"
   },
   {
     "id": "1d0efca557475427",
@@ -350,38 +70,6 @@
     "source": "Steelland",
     "published": "2026-10-28T23:12:10.260827+00:00",
     "fetched_at": "2026-10-28T23:12:10.260847+00:00"
-  },
-  {
-    "id": "51a9df5af2fdedd0",
-    "title": "На рудниках ”Казахмыса” отремонтировали 346 единиц горно-шахтной техники",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1NHpNNzk0VTRyckpGRW5Od25KQnRIVi1tSEQ5STdUeHZ3bTdRYlRSenVGMHZIS0Uza2VKSUt0VTJpSXAyMWVnN0JlcjNPZFk4RGlTal95QkJHUQ?oc=5",
-    "source": "MetalDaily",
-    "published": "2026-10-28T14:32:23+00:00",
-    "fetched_at": "2026-10-28T23:12:11.491018+00:00"
-  },
-  {
-    "id": "b037764258f03430",
-    "title": "Турция в сентябре снизила выплавку стали на 5,9%",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYalR4VU9pWjExRGpmNm9NT1pTUU5qbVRtU2JjR0hfdVdqalpncGs3dFpfT0ltMm9Ta2k0VkZ4VGg4bXpWbmNCVkZiNU1iejhKVUFtQnhMUEZvZw?oc=5",
-    "source": "MetalDaily",
-    "published": "2026-10-28T14:32:13+00:00",
-    "fetched_at": "2026-10-28T23:12:11.491059+00:00"
-  },
-  {
-    "id": "1e2a0369318a5e6f",
-    "title": "”Северсталь” завершила сезонную кампанию капитальных ремонтов доменных печей",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwVS1YaEFuR2xvUVJwUUNUcjM0N3o4M1NRbmNaRm84b0RubVU1UjBTWkpBZkV3d0RKeE1hMzVoNEZZcERULVhYYzYwZVd4ZTZBMFZtbjhZQjVEUQ?oc=5",
-    "source": "MetalDaily",
-    "published": "2026-10-28T11:31:33+00:00",
-    "fetched_at": "2026-10-28T23:12:11.491115+00:00"
-  },
-  {
-    "id": "818fc0bde0cf8e2d",
-    "title": "SAIL в июле-сентябре нарастила чистую прибыль на 315% год к году",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SMkp6UHdiajVfbVEwdWN3T3lhZ0lTQ1hsSmpUYmE4ZzBWRV9mOTVQcUJvMTlYckdVWlJQYmFOekhELTNHREhNNkpCUnBaeGxvSUJUbTdXY2RzUQ?oc=5",
-    "source": "MetalDaily",
-    "published": "2026-10-28T14:32:13+00:00",
-    "fetched_at": "2026-10-28T23:12:11.491238+00:00"
   },
   {
     "id": "c15c629436b17b1e",
@@ -424,28 +112,12 @@
     "fetched_at": "2026-10-28T23:12:14.813429+00:00"
   },
   {
-    "id": "182b0f855c93faee",
-    "title": "Britain to extend upcoming carbon border tax to include refined products, documents show",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYnlUN29fcC1uQlV6THNJMDZRdGFXZlZSYktUaU9pZjZOQzV5emhTYTFOM2pqSkhaNHZDWkN0Vldia1EyODJ3U3RKaklQOXFCaGdOQ2pacEJ1S2RzbVYzVkRjaGhYMmpnUUhlTGZ0V3lWNURlMTZZZHBKdldQSVhtVjNHTDVEdEhLZ1V3SHhBb3lTYS1kWU5xU1FZTTJURlJVamhoNFExeEE2QlhoeDdHVTdJZ0wwNUsxUmVtWTloY1h4eW5OczhJ?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T16:07:08+00:00",
-    "fetched_at": "2026-10-28T23:12:29.477203+00:00"
-  },
-  {
     "id": "6eb3c8c6df39c7c3",
     "title": "Wendy's gets $1.4 billion take-private offer from Peltz-led group",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYnFKUDFDOS1hQ2VWYzRDVXdvOHJ6dkhDeG5ITElPUzc5SkdZN2FxMXhVeFJpb2JEZlJZN0ZzdUVIQ3VuUC0xeEhrVTZza2RNNHpTQmx3bkh0VjBwSE1sWFdTdXV5dDdibmtnOXBRZWtoMzMzUnRSOTQzclNHRnc2UVlHQlJncE1NYmFFMFlwZGt4RjU3YmJiS0VibUNpUXV0M3M3czRsbW5HQnM?oc=5",
     "source": "Reuters — металлы",
     "published": "2026-10-28T19:11:27+00:00",
     "fetched_at": "2026-10-28T23:12:29.477412+00:00"
-  },
-  {
-    "id": "bdd4cbe54367dcdc",
-    "title": "Bank of Canada raises key interest rate, says another hike possible",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQUNfMFh2VXFuRUpyWjNldzQ4dmZROU5kNjhfUlNoXzd1UXNWV0NiTXJiclpmYUlnS1dFUXJ0QkVPVno1VkJxaEpOUDc5Qk5PS2ZBR1NUbE5RSU5ja2FRQmVpd1VZZWhmdjl6dzRFTE9hNGJvWHNCc2VFN2NFQlNvYzNtdjYwWnVoNmdIZUdMRkZBbHY2OTJ1OEpvMFlRYkRHY2ZVZmZKM2RUdU9IckpCMzV2Wm4?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T15:33:08+00:00",
-    "fetched_at": "2026-10-28T23:12:29.477432+00:00"
   },
   {
     "id": "ce12491663398904",
@@ -456,36 +128,12 @@
     "fetched_at": "2026-10-28T23:12:29.477439+00:00"
   },
   {
-    "id": "1d819e5ebee2722d",
-    "title": "36 countries to compete in Eurovision 2027 as Ireland, Netherlands stay out over Israel",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbWZYNkRlbEpKa0JIaTg1SDR5X1NMZHdGUmlRV1B2blhMTDlFa3E2ZWFzTzJsa3pGUGQ4aW1QV0c1d3J0WTVPbWNoOGtMbjJJUEpKTm1uWllIOW9HN0xpTEZsSG1oY0x1VmNmcG9sWWxMem9ORFotekdtczNwU0tWRGVqSnZieklnNVV3Vk9PdjltSXJvWkRtTzM0X2o0aVRnSU1HRkM1ekwxSHFJLS1uVmFRaVJSdVZETGE3SVR6ajI0R1JKaEszN1JXNkxkNENQNjZqTnRB?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T12:58:44+00:00",
-    "fetched_at": "2026-10-28T23:12:29.477452+00:00"
-  },
-  {
     "id": "23157535a7c83106",
     "title": "Meta delays indefinitely its rollout of new commercial terms after publishers' concerns",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYmxxX0JFWUowUGY3OXdUSDhwZkkyampiYmZUbnNVOF8tVXNMdExmTWp1TVBFTmQxQkluZUp5UHg2QTZTS1JkSlMxV0VWRURtSlZZai1COUFOYUF6RHo3aDZfMUJ1Y2NWSFI1QXQ5cExYUlgyQ1VUWkFYSkZmNlJjWFZYR01sYjVhOFFUb1RMc0hVUXBDSDh3QkN2OUk2U2FoUnFLVjhxOGFzaWNWZHYzZVFKR2Z3eC1xMWRSX1QxTzZoR2NGaWNJR1laMHBuZw?oc=5",
     "source": "Reuters — металлы",
     "published": "2026-10-28T18:39:43+00:00",
     "fetched_at": "2026-10-28T23:12:29.477460+00:00"
-  },
-  {
-    "id": "e2b83573af0e6aca",
-    "title": "Equinor warns Europe is vulnerable to winter gas price spike if cold weather hits",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcEt6cnhrTXVDSURqaGNVdGRlT1l4QzNJN3NHcDB0RHB5emRCTWhxYy1LZHVTdDhGbmxmNHBRNWFVR3RWd2lfTlF5bDBNd3lTSkRfTUJsSHZBQl83dldKWkNyemwwdzA4QkxOdGFEZ2VVdGNGOW5TbWZpMmY5M1JIaFg5YXNkRmRObF8wMWp3dDFEOHJhZjRSQTUwc0pGSU1vRFBsQ3lPMDVmTmZQM280S3huclJjdnBXdnpZTHNURGIzLUduMU1DM2tn?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T13:26:09+00:00",
-    "fetched_at": "2026-10-28T23:12:29.477470+00:00"
-  },
-  {
-    "id": "fa228150de43d8d9",
-    "title": "UK homebuilders slump as budget's first-time buyer scheme disappoints",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVnNKeVZDczBqYWoxcmRkaUFBNkZaSFNnWmZHYXZ3QnJsMVNSQ0pLaWVnZUZvQXJqeDl2UWJxY0I4NFhoWWhRdVBUR0dnZE5tRjA1cGI0SVQ2ZW5OMFVVdG5xR19YVGZCczA3ejZvWndoNy1vbGk0eWJ4cE00cjNMdW5OUGtsNElmZUZtaGpFZlNWbk9qT0FuLURZeTBjX1V2STZmMVVseUVxZ004ekVEM0tsX091RjliZHRTRWE0QkdVQQ?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T17:00:24+00:00",
-    "fetched_at": "2026-10-28T23:12:29.477486+00:00"
   },
   {
     "id": "a78439867960b3ba",
@@ -552,28 +200,12 @@
     "fetched_at": "2026-10-29T02:28:40.948583+00:00"
   },
   {
-    "id": "4aa041a225868127",
-    "title": "Инфляция в РФ с 20 по 26 октября составила 0,08%, годовая замедлилась до 7,11%",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6MkN1OElycjRqc1Q3ZEpvTXZVdHR5c2R1UUUyWnFaSHZmQ3NWZGJjbWw0aC1pNFRnUk9MTUhrVDlwdjlFQ2VuR2hiTdIBS0FVX3lxTFB6MkN1OElycjRqc1Q3ZEpvTXZVdHR5c2R1UUUyWnFaSHZmQ3NWZGJjbWw0aC1pNFRnUk9MTUhrVDlwdjlFQ2VuR2hiTQ?oc=5",
-    "source": "Росстат",
-    "published": "2026-10-28T16:05:00+00:00",
-    "fetched_at": "2026-10-29T02:28:58.249578+00:00"
-  },
-  {
     "id": "f700c3b004b83fcd",
     "title": "Применение искусственного интеллекта в сталелитейном производстве в Китае.",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wZmowZHlldGQ4aGRqQl9HUkhLajg5dnYzQzV5eG5GYU9jRXYwajNiQ3JlVDZtQ19wdC1Qd3NYS2pfeXBGOGVuSUZHNW1ZQVcySy1zU0FhZFFwU0dIRTMzX3I4QURkVXkzUERQdXlyd2pibjBKQXVKaFhqTXM?oc=5",
     "source": "Росстат",
     "published": "2026-10-29T02:13:36+00:00",
     "fetched_at": "2026-10-29T02:28:58.249600+00:00"
-  },
-  {
-    "id": "b8c45bd7fb984384",
-    "title": "Авито Работа представила индекс конкуренции на рынке труда за III квартал",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02RHptd3F0Tk8yRkFaWUdlWnQ0QjVsNGNlWTltZ3JNSWF0LVFaTmVFdC1UNUVLTWJ5d2ZoZnRXWXNybXFENFlieXhpRXRRYWFpemNEYg?oc=5",
-    "source": "Росстат",
-    "published": "2026-10-28T14:42:00+00:00",
-    "fetched_at": "2026-10-29T02:28:58.249626+00:00"
   },
   {
     "id": "48d8d34bf812762d",
@@ -592,14 +224,6 @@
     "fetched_at": "2026-10-29T02:28:58.609805+00:00"
   },
   {
-    "id": "3abbd7f9d55a1018",
-    "title": "European gas touches €100 for first time since 2022 energy crisis as consumers, industry feel the pain",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZmZZVVJDOHFvUk81TDltQmFoQmlUOTZqaGNLVEJ6UEtDMnY4VUlJd0dJVTlEZWpMX2Y3NHNOWF92QVpKUjBvdG5ybWZfYlFsNHpTOVRIUlFhWmgtcDRkNFVqdmd0ejhKTU5EWWRlRUd1bTMzM05tYjR3b0RMSHdQb2ZoVGtvQ2hDa0V2blR1bHdlRHdoZF9kbVByNlJPdVd6bTFwZW5lczBfU0p3RU1LZmpJOWtMcnhVWFkxbk9salA?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T15:28:46+00:00",
-    "fetched_at": "2026-10-29T02:29:00.680012+00:00"
-  },
-  {
     "id": "76de63d61b673d18",
     "title": "Oil prices fall as peace hopes offset fears of growing Middle East conflict",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdy1kTGwzTi1ZWVpiLUFTbF9HS0VGbXFnVWhMVzBfOUhieU95OGhLZnpZLTB3ckdrOEFMZms2UU1qYUMyY01yd3VOQmNhNGU4MmZvNE1uUzdqcXc0OWxLYlRRSk5NaU85cUdZYTd0a1d0QU93S0JfaTNMdlpVa3pMeVBUZnFtd0ZMVXhMWGhHejZOVjQtZlN2ekVsaTdWU2hCVE8xaTlpamEzXzQ?oc=5",
@@ -614,22 +238,6 @@
     "source": "Reuters — металлы",
     "published": "2026-10-28T20:51:00+00:00",
     "fetched_at": "2026-10-29T02:29:00.680083+00:00"
-  },
-  {
-    "id": "a4287950c88083f1",
-    "title": "Stellantis shares leap on bullish cost cuts, cash flow comments",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcy04bFRZODBHbmRnMHpGWWVIcW1ab0NoLWZVeXFkdWszd0dHYWwyQVI4dFJLVVdGTy1KbHZTa0lUYi1NNGtIVWg5eWlxcktWQ0lDMDR3VFd1al83ZFB5TlBnX1ZMdGlpVmhUNGJzNmVSQWUwbEFFcXluaWlQZ0NyUUtrXzlNMHJRZ2ZuNWJFeUpfS0VQTDd1T1hicWcxTzlSR0x5bDNjWmRoTGc?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T14:49:56+00:00",
-    "fetched_at": "2026-10-29T02:29:00.680098+00:00"
-  },
-  {
-    "id": "8952afa7b47939d5",
-    "title": "Germany set for record trade deficit with Asia-Pacific in 2026, report says",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTTdlT0t1VVBXRElsZDdIX1BRQnlMaVM0emdXanFrVVJlQ0FHdUNqVU1NSHd4cTNUd2FyQ1M5VHJUdy1ORDBocmhTa0V6enRRQi1CQ05PYy1VSUZzRlgyLTFWcktjc0NCd3FrczUwcnBHcHFrQ2NObGdHOS1SSnhmRDhPOXlCYlRmQnJzdVRGLTV3Qy1OTXJ2SmF4U3dLdUpsazdhY0dQX0xzVjl4QmU1YlFiS0Y4dw?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T14:02:08+00:00",
-    "fetched_at": "2026-10-29T02:29:00.680122+00:00"
   },
   {
     "id": "142af240717e1306",
@@ -648,14 +256,6 @@
     "fetched_at": "2026-10-29T02:29:00.680188+00:00"
   },
   {
-    "id": "dc9312e3c1fa8489",
-    "title": "Melexis CEO says China now beats Europe in new design wins",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNnFXbURvVVpNNWJTMXVGUjdvNW1yV254VEZuSmhJM2R6Y3g4WTJKdm04bmMzdUhqM3ZaRVNCOG9pS0s5cGQ3WnpXYnNwRDNwemZDVGNFQnZGTXBSLWtoMWNwVzBYOWFIOVBRbkYtYmFfdW9zSjdrdDlFLWJFYk03Y2MzSTdXRG5vNTd6bWJ2Zm5nZERyenBHckhhdFFpTUF4X21QckVR?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T12:47:43+00:00",
-    "fetched_at": "2026-10-29T02:29:00.680201+00:00"
-  },
-  {
     "id": "87f1a786398c251e",
     "title": "Cleveland-Cliffs says Stelco is in full compliance with its Canadian undertakings",
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNGhXdThZZ0lteTg4VDFjbTh6dVhMMW1jckZoSFJ0cDhNWVctUjFOYmFyUGRLZUlWZGtiNEZidlMtcENUYjRRZjNPbGFfWjRhV3huRHVNX3gzb0hkM1pUNmpJeVNNaHRNSnlKTl9QUDdkd2kzT19HeHR0VWFwMFd3ejJLd2xBc1pQX2t3emdlYXBRMWJ5cjlUd1ZSYlRZejJCMVlWTDBBOTNZajhLdkJHS3FWM1g1Y2NUR1VJN2JZVzFocTNlVnpuajZGN2hJNnBjYktyaFY3VWlzdFk?oc=5",
@@ -672,14 +272,6 @@
     "fetched_at": "2026-10-29T02:29:02.770988+00:00"
   },
   {
-    "id": "34f851a9e4759899",
-    "title": "Canadian new vehicle sales down 0.8 percent in August",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSHl4R0JwODVIeTJqNWtab1hiejhOaVM2MURBNEkyX3JWWU9VRVUtYVFDUTEyOHhraU1LUVRGTUx1VVppdmM2WTJDbUVwQndMcDI0V0todWVtX3RjZlhqZEhGMElKUlJZYzJfeG9adnVxVXhRUW03a0IzR2pMcVRSZXBUUzE1VTVPTmNQOUtxVE5YRDBCdHJhdnBaNjBhZUtGcl82WEkteUVnb1JzODRXa3NlTVI?oc=5",
-    "source": "SteelOrbis",
-    "published": "2026-10-28T13:50:47+00:00",
-    "fetched_at": "2026-10-29T02:29:02.770999+00:00"
-  },
-  {
     "id": "d51aec7f86f4beb1",
     "title": "Три десятилетия на ММК",
     "link": "https://www.steelland.ru/news/business/15988.html",
@@ -694,22 +286,6 @@
     "source": "Steelland",
     "published": "2026-10-29T08:50:56.418322+00:00",
     "fetched_at": "2026-10-29T08:50:56.418325+00:00"
-  },
-  {
-    "id": "be41738e975c2cce",
-    "title": "\"Аэрофлот\" готов начинать работу над третьим контрактом на поставку МС-21",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1nUHh3bWlSZnNEZDNoWGRlSTlraVl3ZTBKLVJ2LXZ1V0JLRFJvcVlRSEY1Z1l5TlNOOGMwVy04aEE1Qk9yLUNqYzZLTFBGbkw4?oc=5",
-    "source": "Металлоснабжение и сбыт",
-    "published": "2026-10-28T14:57:00+00:00",
-    "fetched_at": "2026-10-29T08:50:56.860851+00:00"
-  },
-  {
-    "id": "7403a3fa75650b43",
-    "title": "Комплекс по производству высокоскоростных поездов на \"Уральских локомотивах\" планируют сдать к концу года",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xQTJJYnhROHN3RUVfc1JMNzBBR2pYRXJ0TUx6aFVWMnptMHUzZWNiT3ZvWnBUaWpaUkptbXZjRHpwampXT0JLV0trd19rSjRP?oc=5",
-    "source": "Металлоснабжение и сбыт",
-    "published": "2026-10-28T12:29:00+00:00",
-    "fetched_at": "2026-10-29T08:50:56.860863+00:00"
   },
   {
     "id": "27936652fb65e8f9",
@@ -856,14 +432,6 @@
     "fetched_at": "2026-10-29T08:51:07.972062+00:00"
   },
   {
-    "id": "a0094f2079cc1d4e",
-    "title": "India's September industrial output grows 6.7% y/y",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc081QlVqdFg5NnNJcXZocmdUUXRZaGhxVzkyTy1kUjIzSUtUcGZmUWNvenUwaWN6cUh1aFR6Uy1nUEdvVVFmcHF3SnlFTU5IX21oVnowZUFkQWNBeVg5M3ZrSGwzUmw5S2NldjZpVWpmOWs2Z0psVjNxcDhadFdTcGRMZmVSaHBXeWwzSFN4Vm5zSzRabC1qVWNB?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T16:43:33+00:00",
-    "fetched_at": "2026-10-29T08:51:16.576920+00:00"
-  },
-  {
     "id": "f8c0c6a351fe2424",
     "title": "EXCLUSIVE: LME plans metal tokens push tied to Hong Kong's 5-year plan, sources say",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVZlWTY1ZE1YVmgwU05DR3MwRW5wM0ZpVk12ckpEZGl4UThvUUtfdTNVTDZyVkhpVFQxV3Rwd0V4azZpX1Y0N0tBd0FQQWpSTmZwUmdmNmxxZzhHQmFaOG95b2cwTFYzTjg0c2tnSVdxZFRTUi1ISV9SYW9VVEIwZ0tYcEtxUzNKbjl5YkpWQTdxcl92V2NkbmZjR3I1Q2lIOXRlUkZrb2UtLWpWX3hlNzg1dFNCdw?oc=5",
@@ -894,14 +462,6 @@
     "source": "Reuters — металлы",
     "published": "2026-10-29T02:12:00+00:00",
     "fetched_at": "2026-10-29T08:51:16.577095+00:00"
-  },
-  {
-    "id": "05fb90e66f24c4ea",
-    "title": "India's Pidilite Industries quarterly profit rises on steady demand",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaEZPamlRWHk3d1hHY2NhYmk3TzgzaU1YTlFHTFRscGN1Mk9CYko1RHNMVGlVa0ZSWFF1ai10MXUxVm1FTUluTEFpWXdPd1oxNmxmVUo4bDJxNWhRcEd6TWY4ajJEX0oyNjJmb0Y0ZV92ZklsOWFHUElGUnA1aUEyNDVxZ0Y2QmliSW9pR3lmQ2FuZ09lQkxhbXM0SHIxTmVBY3AzaEEyLTlWQTlBODBWMQ?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T14:50:49+00:00",
-    "fetched_at": "2026-10-29T08:51:16.577159+00:00"
   },
   {
     "id": "f92fe6ab77f23e6f",
@@ -1384,14 +944,6 @@
     "fetched_at": "2026-10-29T15:45:05.737660+00:00"
   },
   {
-    "id": "e9f631e51a59bee4",
-    "title": "Iran's Revolutionary Court sentences director Panahi to jail term, travel ban",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVzczN0VQaVNCellIWU1NczBXNzIyQTZIWjZLY1Z2aGFPNDN3amdLeEF5ZGxJU0MwTFBFeERGaEpnaVZnSVhwSzV3VnRyZXhqRG9UamEzUUdfd2E3TjUtZTNleFp0RHZYNDlyMEF0UXJpOHVGUXZ2WHVMZTdwbzEzVU96dVNEWWxGRm9mdHB3WkVNYXNzdGpCQm4zYXFrWDJfZlN2d1Fzak0wLVFKSFRlejZ0WWZKaVNjMmtBRjZHWGtZRjUzd0xyM1dZWQ?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T14:18:07+00:00",
-    "fetched_at": "2026-10-29T15:45:05.737679+00:00"
-  },
-  {
     "id": "03d0135f0c229181",
     "title": "Honeywell Aerospace lifts second-half cash flow view, tops quarterly estimates",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWVJURVpLZzk0c2pSSUM0bjlBM0w5NEdoTkttTjI3bFotOTVISWVCbE9NSjg4TjZ6dWVralBndC1uM1FUeGVlVTY4Z0RFelZvYnc2XzkwaExRWGRMWWJ6QzBUWFc2UW4wb0kyR3hDRTNieTY1dy1hSHZ2bGxfTHo2Y3FrVlNpT3F5WGR2dWljYlM2VlVGVXpORUN0bTVtYXE0dmVKMnIyX0dJRkRsSk4xUGhnUU9uU2hHd2MycGtTTEN4MDFSRFEzWGpuVGZ6el9IMjJlbk9MNEk5Zw?oc=5",
@@ -1414,22 +966,6 @@
     "source": "Reuters — металлы",
     "published": "2026-10-29T14:38:29+00:00",
     "fetched_at": "2026-10-29T15:45:05.737738+00:00"
-  },
-  {
-    "id": "1e3904685630a391",
-    "title": "Michigan Senate race a test of attacks on Muslim candidate, progressive agenda",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZlRJd3hCcDg1M0V2dnh3VHo3UTAzSFhUOEJQNmNNaUNzRUZMeUVKRTk4Y0JWT0JMSVdSbDNlV2VjYnByNFBPMmkzX3Q1UHItczBJQ3E3T0haX1h4d250WVhLaWlDcTFKTHMzeE8wNkgyUjFybDFtbjdVeXhPaGNtZHBBQjVnSkViYXBTR2YwU0dRajZFV0pSNDhKQ0VxejhsRUNhVVdpdWcydnFQRWJKbjZYV2o?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T15:19:31+00:00",
-    "fetched_at": "2026-10-29T15:45:05.737750+00:00"
-  },
-  {
-    "id": "d0fd63d228c129c8",
-    "title": "Germany brigade in Lithuania to monitor Kaliningrad, Belarus with electronic warfare",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZjdiUWRsR1FsbjJUVjZLbTlocVo3cjNRZnZtcDRZY0NUbU5WR0hjYzhwRENEV3N4ZlhGVDZzM0hyS09yc2ZTc0V6MlFydjl5UVZCdGRVZWNjcDAxYmZWZmlkZUUzcUpjX1VMaF82RmdhZ3plV1FvcTdlUmlTbGxWLVFUdnR2VG14MnRSOTdYSUtLM1JTa3ZHZ1FERkRlVXg5ci10SVJJQWpQTFRRY0RzbXVHVnF3bUI2dVZV?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T16:10:04+00:00",
-    "fetched_at": "2026-10-29T15:45:05.737755+00:00"
   },
   {
     "id": "22ca3dc07910e48a",
@@ -1496,14 +1032,6 @@
     "fetched_at": "2026-10-29T15:45:05.737809+00:00"
   },
   {
-    "id": "51e3d2a5a568225e",
-    "title": "A timeline of Brazilian Senator Flavio Bolsonaro's wild journey to the United States",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX1NELWo0YlVqWmdjbkZpYU5zTHB3NlNMQ19zek1rZ1FyLU9ta0hoZ2NNc1kzSlJBSWFDejRPVThqck5BWlUxU1JGMkFZOGRmQjlkMFNJQnBPTjIzTUc3SDVJeThmT3lMdU8ycVpWc2huanE4alJXa3ZSal9vNUtVWnZURkJlNHhCbUE4d18xZ0NwN19kbEZpYUEyaWk1V09oU2NsWkZuTXV0OVRxNEg2MzB6SFIxblFtZTQzWHN5QQ?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T16:26:00+00:00",
-    "fetched_at": "2026-10-29T15:45:05.737814+00:00"
-  },
-  {
     "id": "d434f0c04d2ebf49",
     "title": "How teachers are remaking classrooms for the AI age",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQTI1eHdGaFdTZmw1bDY1STBDdmF1S1EtQkZmNE53anNDUUt4TU15VkNsdDU2akpQUHgxaDNiaTdXbno0S1BjLWpFQWtaWTRsNWQ2NnM2YlRNdDV5ZWZtU3V2WDNDbnNGTm9sX3NtYUJTeDk5c2oxazRHOUxHSTJoS3NsQ0NJVkJFTllyMGNR?oc=5",
@@ -1518,22 +1046,6 @@
     "source": "Reuters — металлы",
     "published": "2026-10-29T10:52:36+00:00",
     "fetched_at": "2026-10-29T15:45:05.737831+00:00"
-  },
-  {
-    "id": "07b70f9c2a0c7b89",
-    "title": "Italian judge frees protest suspect, prompting Meloni fury",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPak1XQ3I5Y25ZUUdWTlFEbnJYcTFNRFgxTmYzRXJzVFhkYzNpdHk1NUVyMzlVTzlLOGxhX0Z1QlFMNW45MEFQNlRfS3lEenZtUllHMDQtMnRWZy1oY3NHQXVxYmh6UzA0ZUluSXR2bE51RFFzeF9mUXZPR0JpY2ttdWkyRktiNktZb3ZSb3E1d0dLSkVOSkxKSGc0VDNWX25yNm41WFVyaDl3N1hwYmJKeGk5dGY?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T15:30:20+00:00",
-    "fetched_at": "2026-10-29T15:45:05.737835+00:00"
-  },
-  {
-    "id": "ed6c3fd29e532d55",
-    "title": "Brazil's Flavio Bolsonaro arrives in US after election defeat",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQTFNc0szNTA2RXdkb1BURmJ2bnB2R1BIVkdpN0hEcXlBclpLel9TdVVmbzdFTjNJU291aHlnZlFUdkx5OHdVN3ZndXNmaEVtUmZGQU8tQ3J1RmhFQVZQLWNaTlNDdXUwd0R6US1mMDd3a0w4TVRJdWpic2RxaHFtSXItcFpHNzFiUUs3MXFVQWlZb21sN2x1eHQ1ZlY0bmFpS3NyYkxXb1FlSWZN?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T13:41:43+00:00",
-    "fetched_at": "2026-10-29T15:45:05.737840+00:00"
   },
   {
     "id": "8199dbfee721d32c",
@@ -1600,22 +1112,6 @@
     "fetched_at": "2026-10-29T15:45:05.737894+00:00"
   },
   {
-    "id": "7bcc6245d84fba66",
-    "title": "Dropbox plans 9% workforce cut, technology chief to exit",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPalU1amdTWXlzWlhyYjl4VjduN2ViWFpKdHB4R2wtMDRXWWNkMlNkRktRcEJ3bFd2MkRiQURMd0N5Ull6dG9zaTRKMUF3VUdiNWk0bG1NTTJMbjJKOUlRSU1VWkhLTmozenlfYkloODZteVhPU1Y4UGRIcU81eno2djVPc3BXQmgzU1lKNnJudjdOYUgzbDJxN2ZqUkdEdWRNYTlBYW05UHJ2NUY0bXBZ?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T13:39:44+00:00",
-    "fetched_at": "2026-10-29T15:45:05.737905+00:00"
-  },
-  {
-    "id": "6513aa7595200cfb",
-    "title": "South Korea media commission fines Google and Apple over app payment systems",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcW4xekU2MEFsTlhLV2hTT3luWGVvLVVlb3FWVzJOV3hDX1R2eDFzNVRfQWhCSDFOOE1obl9rblBfSldIYTdwMGlpbmkySzYtYTBZUDZJdXNrUUxjSEw1LVNEUGYwN01obGJOTExsQXdoSm1zMldSS0tUek16cVFqU2I2M2stQXo0eGc0NmNCa1dlV3VBYW0yNGdkYXg0emQ3SFlmbjlmcHQzd0lRZUtJUDlWLWI?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T13:04:46+00:00",
-    "fetched_at": "2026-10-29T15:45:05.737914+00:00"
-  },
-  {
     "id": "22e4daf952a3b5c4",
     "title": "FACTBOX: Data centers, oversight dominate US midterm election battles",
     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQ2RLNE1zdGFCdHFIOTdtUHRDMEd0QW1ocU1XRHBkZU0xNFZrQURBUGp0NzBFSkkwa3BFcW9fQi1rSzhXcW44Z1BHZXNpQ0pRdHlTVVVma1ljcHN3RHR5WXQ1aEFTUjdhdnhMNFdBQUIwR2Z4QnNzbFZJUU1wMXVTNnFYLWNzVjBiQk1ldXA3WnlQYXNYV1F6WEZQZDFvR3VILV9wMUZyMjh0LTVjTnNqcVpSaTd1LUd2aTlNcXJHM1BXVm9yQTJ1bjgxVGdtcEg2ZEZfek11NmJybXBFbi01MG9SUnJPT3NGMFdMMA?oc=5",
@@ -1646,14 +1142,6 @@
     "source": "S&P Global",
     "published": "2026-10-29T14:18:32+00:00",
     "fetched_at": "2026-10-29T15:45:06.138401+00:00"
-  },
-  {
-    "id": "df2a3d9e680247a0",
-    "title": "Saudi Arabia's Renewables Future; Global Data Center Build-outs; and UK Private Capital Deployment Rush",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdllyb2N6WF9MZXZFZFdtWEdrMDNid0VpTnd1YXlRdlZmcHJKcmRIT0ZZaENuUUpPczhHOHlvRnJQRUFTaEVjaURLay1CZlRqRDZDRkV4bmdqYWlFSzVBTFcxSTd4b0VxNi1TV0tXS0pTaXQ0SjIxX2lsY0Mwd2ROYk9jZkIxU1pjUjlNQS0wcw?oc=5",
-    "source": "S&P Global",
-    "published": "2026-10-28T11:50:01+00:00",
-    "fetched_at": "2026-10-29T15:45:06.138406+00:00"
   },
   {
     "id": "25000af0d4635edb",
@@ -1910,14 +1398,6 @@
     "source": "Reuters — металлы",
     "published": "2026-10-29T08:16:11+00:00",
     "fetched_at": "2026-10-29T20:41:06.933410+00:00"
-  },
-  {
-    "id": "747e4be3550e57da",
-    "title": "EQT's acquisition of Range underscores race to dominate US natgas market",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVzBKNWthZ2NLZTF4Qmw4cm5tNGZFb2dkRmN1MmZqQ24xa1JmZTJCU1VqbjJqTjdQampGODVpX0dIWVJFOVI2VFA3eXN0ZEJweFlGLW83d1RKRVdXN2NFWWpVNTFxT05EYkJsc1VGY2drS0FhM0hXZXI5N3hFYzNxV2VNTzlEM2w0ZWJ5Z095RTJYcG5wdXJuWmhJYnphWnVHaFJiQWlzX3E3WHdDbnN1VXg1bjlaVGpq?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T16:09:33+00:00",
-    "fetched_at": "2026-10-29T20:41:06.933479+00:00"
   },
   {
     "id": "ddac45e62870fbf0",
@@ -2280,14 +1760,6 @@
     "fetched_at": "2026-10-30T00:27:25.434906+00:00"
   },
   {
-    "id": "491c82af2dddc0d2",
-    "title": "Nevada unions, politicians caught between AI job creation and destruction",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTVF1SXJGdUFXOTE0REU0QU95Zm44ckxxMzRZSXVPakNTQkFFcjVKMHUtcWdSODFzeTRST2U3SHZWRWxSUjJGUUVRdUoxLUVNWHRKUFlxUktKOUhGdGo2SjM5VVJPUk5LbXNjcW5QbGcwM3diaDV0c05OV3BQS1hwSjJB?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T15:29:13+00:00",
-    "fetched_at": "2026-10-30T00:27:25.434922+00:00"
-  },
-  {
     "id": "7e63d13cfa42581e",
     "title": "Mitsubishi Materials to end copper processing operations at Malaysian unit",
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQWJ3b3UzVW9LYTRGSlNHQ3hZYlBhbGsySnJuWklSM3ptcFFacXR2TkV6UjRNb21uekNnVDBvTWVLbjlDd2ItSWF0a04zYWwtRlZUYzF3WVltSUE1M1NvV2wtbnFVdlJBMTRLaVVXRzlXcWRNS3o3Nm5BMlZDeTVKN0VjUWhBVUcyWnlXZUdhSVJVTUZsRGVxRWZJZE4zQlc0QUVTdXZUb3NFUHNwQmcyaXE0ZXVyb05JYUJ3UGpxTTBxNlRzMkw5MDluTDNLQXpxS0U1TGZ1UGVac2JwRVhtaEc0QzhvWmRZRk1ZRTZsaHpteUFkQ1E?oc=5",
@@ -2430,22 +1902,6 @@
     "source": "Росстат",
     "published": "2026-10-29T06:57:55+00:00",
     "fetched_at": "2026-10-30T06:19:40.059302+00:00"
-  },
-  {
-    "id": "6426672e6f270f70",
-    "title": "Производство алюминия в РФ в янв-сен выросло на 7,8% г/г -- Росстат",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT09IQV9SbDRJUXhFVklDaEc4d1cwVTExbzdvNTJXUTNHZF9UWWFXcms4MHlaRDI0VU83eXRJTldLVHlkdTRtNU85aDBJdnlQOVJVX1VQZzFPaFRuaXEyR05mS0hXa1phWUJKaUZUQTN4aVdiTTQ1QnZ0YUlQeEd4ZlUxTHdkUFgwdHhnX09TQUEwT25KbVpiX1l4Q3NIdzhneDhQeEYxTnRaT3BpVktKeGFFWQ?oc=5",
-    "source": "Росстат",
-    "published": "2026-10-28T16:13:17+00:00",
-    "fetched_at": "2026-10-30T06:19:40.059308+00:00"
-  },
-  {
-    "id": "57123766752a7ecf",
-    "title": "Бахчевые культуры стали самым прибыльным агропродуктом Азербайджана в 2025 году: интересная статистика",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVWY3MGs0c2pNUkNQMVNFS1dtV1Y0WFYwZUNXeG8wYm03YW5WaDFuQWNSdlR3RkNKNXBYWHlSbFhMMnNxTmNYZkJFMkRvUEVmZ043QUpHeFVCT2FqbGdwczJsZnNuUjZ5dk1EUlo3M2VmS2xESUUtMDI2ZnI4Z01qemJmUUh6eWtaY2k0anp6aGVUTVpPWkZxaTk1ZkcxZWthemI2WGZlb0NmZ05md2VrcXBrWmtuSEwzZGRDYUZrYjZ0c0JCUnlSa0Nn?oc=5",
-    "source": "Росстат",
-    "published": "2026-10-28T12:48:00+00:00",
-    "fetched_at": "2026-10-30T06:19:40.059341+00:00"
   },
   {
     "id": "ccccdf609bacbc72",
@@ -2888,14 +2344,6 @@
     "fetched_at": "2026-10-30T13:14:47.268067+00:00"
   },
   {
-    "id": "dc56103fc36f08eb",
-    "title": "Russia's Rosatom says it is in advanced talks to supply floating nuclear power plants to African countries",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMi1ZMmNLbjJKNXRXZVBoLWxDLUlCWFk3OTRiMEhUOU1NTDBESTRNakhKZkw1Zl9xTzdyTzl3cGNNS09jYjloWndJaDlBamRtOTU5NkFGUGRVOUEzMllwQ2pCNy1qWktfZXI1NFpGdFQ3cjBVcHZ4VU02WjZwbHFDYUNNZ2U1YXEzV0U3ZExwMmstTkJGUWxUbDdNZ0xialhiRExDaTR4REItMEJkS0hzMUxvRTlfSkV4d1VfM3Q3VGR5RHA1?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T13:12:58+00:00",
-    "fetched_at": "2026-10-30T13:14:47.268071+00:00"
-  },
-  {
     "id": "c3d5c47e2848e0fa",
     "title": "Weil's London private funds group set to join Gibson Dunn",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNek9IeHktM0lsSUJSNFFGY0c4YnJRQy10dllkRWhWcUVLSVhNUlBYUFN5dWg5ZkZwZGpuZTQyc3dpOHhsRXh4aUdSMlp3X2FzQ05tV0pZdTZrSjdNcWZTUzV3OU1VamoxQU53WHJuNmJJTVVNV21jRUlJaXJab0ExdzhQRFFoWU0wWHR5OF9vT21oVnFpRU41aG9jams2Q1FJckNYTlQ3bVRaWWNqNnc?oc=5",
@@ -2960,52 +2408,12 @@
     "fetched_at": "2026-10-30T13:14:47.268103+00:00"
   },
   {
-    "id": "8dc866e40ed40a31",
-    "title": "India seeks $220 billion clean energy push to meet 2030 target",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS3Nwc1FkYnkteTd6TFFCOFNGRlZoWlNyeW9QQ1M5d1JZZlkwY0NvRDlrUXlEY0F2bDh3MnpCVUlIOVoydlF6ZVRBajhETXFvLXVMV3g2TGFoazZJQXlrdnBsNWhYMHZZLU9UazVoa0VkMGlqeWw0UTluNFJHd1FrTFF6ZUR2Y1dtYUpZbmNBWVhUSWo2RTJzWVBFVng0VUMzcmlLVWhTNlNvXy1SdDdJ?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T12:49:44+00:00",
-    "fetched_at": "2026-10-30T13:14:47.268107+00:00"
-  },
-  {
     "id": "e01fd58a9313fff8",
     "title": "Japan's industry ministry, Siemens Energy to partner on floating offshore wind project",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX28wbEl4U09DYlQ3Q05hTTV6UUF3eWtER2FmdWVIMGNEQ3dOaVRRSW9peVVmODJNclNlUXFLb09ZaWJlRlZ1bWZhM05PUENyNnRrdUxBaVRIcWxMUkJkY1N6RUZmTktkMl9SZHI0YUFld0dqYjRmbHVIV2tONmZmYUF3MV9lRlRIRTRBLWFEUnFFRG5uazdBVkt0YVN0eUMweFhWUEJNUUgwWUpZckdMQmdOS0ZOOF8wc3EyV09GcFc0N2I1eW5Ia0Z3?oc=5",
     "source": "Reuters — металлы",
     "published": "2026-10-29T03:09:00+00:00",
     "fetched_at": "2026-10-30T13:14:47.268110+00:00"
-  },
-  {
-    "id": "c33881318a4f6ac6",
-    "title": "US crude and distillate inventories fall, gasoline stocks rise, EIA says",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa1hhSE9qcjBnV05nbUJKNmwxbmFFUmM4MG5QdEVCaUoteHJQNVFwaXJUemg3RU5yWVMtWnh4U19tLW14Znl6dWZIUDRZdm5rcENwaUZVOEUyQlR6azA1bGRMX00ydXJ5UU1fRE14SE1nQTVxdUt5bkNDTV8tMmE0Z0JYdEtQdnBUbXhOSU9JMFpzdnltMjRjNVBFX1E3YmpIbXpPdU5OM3BvU0tkMmN2LWk3NHkzZFI4eE51eGE3Q29LekU?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T15:22:01+00:00",
-    "fetched_at": "2026-10-30T13:14:47.268114+00:00"
-  },
-  {
-    "id": "99bfa10d462a72df",
-    "title": "US closes $5.1 billion loan to Alliant Energy for new gas power generation, energy storage",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWmQ0c2FUVWhaMXlBcU94NERDUlp0YzhfdFpLUUpsaDhLeU5RRTVEU25GbXp0c2xtdDFlRmY3QU45TkRWdjFiR1djWXZGT05QbHY3ZkVDTVh1b2N1c2hRT3djc2gzOGh2d1B1M3ZqTjFhNTloOXN1ODBXM1VvTk50ck14VG9qLTJaeHoxRGU5VW1XSlBEdG5PMS1KbVVFcWx1QVp1UGg3X2YwYk1idFRmWVF0Z2xqMnNYZ2dqaHhjNA?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T13:18:20+00:00",
-    "fetched_at": "2026-10-30T13:14:47.268118+00:00"
-  },
-  {
-    "id": "459a06e0aa3e9d34",
-    "title": "Bombardier, UK's BAE explore partnership for future combat aircraft programs",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR3Z4bjRBV2hpQmk4X1A3bFNWZ3VLSkhDc0g2NzQyWnJsdjFWUmZsN2ktU1VHcWd3eTNMUWJNWXZQY2tTNk4tRHJfN0VaRC1RMlljOUJTcGUyVjBUWlRPT0puM0ItVkhOVXhmUHpiOWctZGtZS3ZXOU5GQ1dETXRvWXVPREptMGk4TmU4a2ZCT3BDN2piSWRnQXZuMUxUNm83cHFCdnpqSzNWN1ZNSFJDQzFR?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T12:44:43+00:00",
-    "fetched_at": "2026-10-30T13:14:47.268125+00:00"
-  },
-  {
-    "id": "6e9cf1f81c4f37a5",
-    "title": "UBS raises Brent outlook, sees oil at $110/bbl by end-2026",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQk1NWVk2NVlpU28wSXlnbk9TTEJ4ZUZLY3BuVjVBbXlieUFMaTZhSUZIZVk5M1o3WGhKNnU3WFUwVnZVdVgtcndueTJpMDBJenZES1pMcXFtNGFxUEJhdjRORG9EOXYxbmRTdlQxdjZtYXE2eGNrOWZKQ2F1dGUtVmR2akR5dlpRWHlTWDVOUDJWQWhqYkhmdERQOUJ4SDZjNm5JM28zTQ?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T12:43:43+00:00",
-    "fetched_at": "2026-10-30T13:14:47.268133+00:00"
   },
   {
     "id": "0dc68128a3e495ef",
@@ -3856,14 +3264,6 @@
     "fetched_at": "2026-10-30T22:40:21.503683+00:00"
   },
   {
-    "id": "e24dd2237f2c2f28",
-    "title": "Indian e-commerce player Meesho's quarterly loss shrinks on rising orders",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMExLVTU4MmRnZmVqdFQ4YW5GMVBLOFRtZmUwTnF3WGU3Z05WRndOcFB2STR2RG5YYVllWnh4MzlVY3RBTGlZRjFFMVFuSDJiV19ZNHRPQjRVTGFmOFhvTXp1UHJhc05mRnI4X3lCdllITlc4NnkzNE1iNkRicWIxc2JHTzAtTDNRQU11MjNyUkt0UUx0WWQydXlSS1dOQ0Q2ZmM0VWYwUnV0UEJGMUlTZFY4eWgtUGMy?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T12:48:24+00:00",
-    "fetched_at": "2026-10-30T22:40:21.503698+00:00"
-  },
-  {
     "id": "e05b1d517a827aa7",
     "title": "Investors pull money from US equity funds ahead of earnings reports from AI hyperscalers",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX25peXVfYi03bjRDTnNWNkRoMGRvR2pSaUZnYlE0dkE1UjVraU4tUjVNbzd6OGU0bXo1Q3pheW45ZElCaWVoU2FlbjNUc0t1Mm8wWXdhVDNlcEZHQTZ5d1BqX2Vtd2RsSGtFcHo3dnNrZExsTWxFem9fREc2MmtaZUN2SGdLVjlxekJBZ3BXX2pWVkhBM3BOSHpJU0ZvUzlqaUFMZlNXTUR6RXJpMGFRLU5MRFVvNzVHRTZWMw?oc=5",
@@ -4264,14 +3664,6 @@
     "fetched_at": "2026-10-31T14:02:13.333207+00:00"
   },
   {
-    "id": "e1e738ba605a46f5",
-    "title": "GE Vernova boosts grid push with $9 billion Trench deal, lifts revenue forecast",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObF9CRlpMQ1Vnb3hHT19ZaXJ2UjFrOVdORXRNVEp6TnZSMjRlcFpKVllVdDNTYWQ2V3FpMnRLMlI0SEhmQmh3bDBrUHI0SEQtaFFiQ0tyTzVteFpWb19lMkZyaThLLS13UExxVG1EaVNaZGxEZHFJYXBDVUI4cVpNU3dGSGc3amJUcEFMdGlES3FFVl9IeHg0X3UtMEQtR25SYWtNTEFSS3pQRGNUZEE?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T15:53:53+00:00",
-    "fetched_at": "2026-10-31T14:02:13.333299+00:00"
-  },
-  {
     "id": "70b6c03ec16bb334",
     "title": "HF Sinclair posts record quarterly profit on refining boom, appoints new CEO",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVlBLaUpGYWpRdGFBMy0yd184VnE3aXktZF9vYi0yZ2xtVGJWdGsxZzdtSzVXeWFFU0g0V2VmaTZEcjJDdVl5dVhjYV9yTEtVaHhlVHplZmE5MDA3OWd1MElNNWExaDVfWmlkUGxCT2lXbmp0QXZNMEstOGZXMEdZRGlFWTdjeFhLZHc5ZUZ5R3VFc0hPQlRWMkUzcWpTTHQ1Z2E1WXAyYktZOFF2NklZ?oc=5",
@@ -4390,14 +3782,6 @@
     "source": "Росстат",
     "published": "2026-10-31T10:00:39+00:00",
     "fetched_at": "2026-10-31T18:28:49.837358+00:00"
-  },
-  {
-    "id": "22b4165327d4b7b2",
-    "title": "Импорт стали в США снизился в сентябре",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84cVR6VDRCNElaRFY2Z19QdDFXUDlGUVotTTVlY1hQbDV5ZmtNZGxXNmRmeU1iaUVaeGVSZWJJMkxFQU5rZEJkcy1COGhPWjgwQXpiT2o5b2xjang4TVp3TjA1dExRMEY2RzE4QnUwNG91Tk1SeXc?oc=5",
-    "source": "Росстат",
-    "published": "2026-10-28T12:50:41+00:00",
-    "fetched_at": "2026-10-31T18:28:49.837387+00:00"
   },
   {
     "id": "78365f4620e5f6f1",
@@ -4544,14 +3928,6 @@
     "fetched_at": "2026-11-01T00:31:50.663169+00:00"
   },
   {
-    "id": "f834058a08ec9710",
-    "title": "Продажи автомобиля \"Волга\" впервые превысили продажи \"Москвича\" - Комментарии к новостям",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQQlpuYzBndjJFNF9aQXFMSGVRNFhuM1BrVlkzNWNGQjdqODdjTUN1YVdaX2k2MVVNNi12SERPRmthN2ZHcExPaUYxd2VtU0tPdWhwTFdGUmtDSkhSNk5MdU9B?oc=5",
-    "source": "Металлоснабжение и сбыт",
-    "published": "2026-10-28T14:05:00+00:00",
-    "fetched_at": "2026-11-01T00:31:50.663177+00:00"
-  },
-  {
     "id": "149b18627ff5fb8c",
     "title": "НЛМК опубликовал промежуточную бухгалтерскую отчетность за 9 месяцев 2026 г. - Комментарии к новостям",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94QlVtaVlwOVU0bEpQTnFVSU9RYWU3dWJFVHFRNUE3RXJrckFTRmtUMFVZTzdNVnJqWFU0clFBVE0yRjdTd2lnalZONW16M05iellGNjVfejNzTGk2WWp3aDV3?oc=5",
@@ -4598,14 +3974,6 @@
     "source": "Reuters — металлы",
     "published": "2026-10-31T21:24:25+00:00",
     "fetched_at": "2026-11-01T00:32:06.884515+00:00"
-  },
-  {
-    "id": "cb9916e8dacbf7b0",
-    "title": "US regulator proposes new rules to speed up LNG projects",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVjVWVk14cUgyMXRJZjVrbHBMcjZOTzF4ME5hamM3MGU4TU5jX1pReUJUYm5jVU52LTk0emJRWEtHUG9Ua1cyOVBYQnBuS2Z2RjhMclYzY3JzRTRQNG8wd01meG51LS1Ielk5V09BYnRYWUY4dC1LdmQ2aGQyWlNScC1KTG5kOElfbTItOWF6TkNwZlE0ZzE4cVlDalFUN2NkNy03VFkzZjZEUQ?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T13:11:26+00:00",
-    "fetched_at": "2026-11-01T00:32:06.884636+00:00"
   },
   {
     "id": "5f524e11309b2a5c",
@@ -4734,14 +4102,6 @@
     "source": "Reuters — металлы",
     "published": "2026-10-30T12:27:43+00:00",
     "fetched_at": "2026-11-01T06:47:15.126644+00:00"
-  },
-  {
-    "id": "79d33bd97240102a",
-    "title": "Russia turns to Arctic WW2 route to export grain",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMFE0ZS1NU1h5NzQ2UHVialJIWjV2bHNYN2MyaGpXSXNDQ1FURF9lbHlidHV0VzVSc2tvNkdCS3JzOUFLZ2wtYW1jNVI4ZTVaUzRuRElFWEdQX2dPX1NHQjAyczVBRV8wcmx6R01rajdPVFhRN1VVVF9nalNRbHN6Tm9fb25rSEFuM3M3eWlJTEo?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T16:56:00+00:00",
-    "fetched_at": "2026-11-01T06:47:15.126683+00:00"
   },
   {
     "id": "980425b242541035",
@@ -4904,14 +4264,6 @@
     "fetched_at": "2026-11-01T13:51:49.311020+00:00"
   },
   {
-    "id": "1e9877c5a7608003",
-    "title": "UK's Healey says government will fill defence gap by 'reprioritising'",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVVlMZnVReHVKUHJzV09jMERDMHZMV045NjRaMlRoSnI3WHNjdTY4ZDhycndTWW5leHg0TkVYZVJrcU9VQm9XSjVIYTB4N3VsSDlTWWd4Y1B4QS1HQmFMUXVhdXRjOVVadDkydnptMG4tTTNQRUJneXNTVkJ5TXJWcDY3UkJjb0FLX0llME5NSXpkWnc1cmpnZ0pYUlhHekVxY0VTaUd1anc4RUk3aGd1SHdNXzF5clI3WWd2QkVmWjk3dw?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T14:40:22+00:00",
-    "fetched_at": "2026-11-01T13:51:49.311039+00:00"
-  },
-  {
     "id": "89f0324899c6d4b6",
     "title": "Производственные результаты Solidcore Resources за 3-й квартал 2026 года",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YaGtZOFNFZmlPSHJKYmJBU3Y4SlJSWWJvWEVRcFh0d19XUm84SEJicENySHQ0RHZyTmNPQ2hWb2pncEJBY0wzTWRBU1VhYjlTMzFrUVdmWDRjdw?oc=5",
@@ -5072,14 +4424,6 @@
     "fetched_at": "2026-11-01T22:27:27.961536+00:00"
   },
   {
-    "id": "7701d96ee5df1fcc",
-    "title": "\"Аэрофлот\" готов начинать работу над третьим контрактом на поставку МС-21 - Комментарии к новостям",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00WnZNdmVTVEtqUDExY056ekxQZlVTRXBvYWxGTXZ5WU9jSUhkeF85MVp0VmxIVkE2cGktdVZxenFhMVpuZy1idjdrZEIwandDNWN4VTc1N0w5Uy1xTUNOM0ZB?oc=5",
-    "source": "Металлоснабжение и сбыт",
-    "published": "2026-10-28T14:57:00+00:00",
-    "fetched_at": "2026-11-01T22:27:27.961543+00:00"
-  },
-  {
     "id": "78213a8613435223",
     "title": "«Росгео» расширяет сотрудничество с Республикой Мали - Комментарии к новостям",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aSmRjOEhLamRYWGV2VlA0Y1NUX3dLRnluUk1UeGRqOE44Q2M4ek5DN0gxcHFJX0lWcHAyVjF0VVpRT0k5ZjFjMzhoUmVFdEJyMy1CZGdTU3dfTDNuVnV1UUJ3?oc=5",
@@ -5118,14 +4462,6 @@
     "source": "Металлоснабжение и сбыт",
     "published": "2026-10-29T07:46:00+00:00",
     "fetched_at": "2026-11-01T22:27:27.961590+00:00"
-  },
-  {
-    "id": "ad2444eb5511ca4d",
-    "title": "Продажи автомобиля \"Волга\" впервые превысили продажи \"Москвича\"",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5Q0t6ZHVvS0s5bVZBMGx5X3AyZmdJLU9iT3BNaHpJcUlDRmpydkhzd2wzTFpySGpzS2d3aURYdG16YThjYXloNTZyTEFnNVh1?oc=5",
-    "source": "Металлоснабжение и сбыт",
-    "published": "2026-10-28T14:05:00+00:00",
-    "fetched_at": "2026-11-01T22:27:27.961597+00:00"
   },
   {
     "id": "7f4c87c3e8dc31ea",
@@ -5230,22 +4566,6 @@
     "source": "Reuters — металлы",
     "published": "2026-11-01T19:05:37+00:00",
     "fetched_at": "2026-11-01T22:27:45.757843+00:00"
-  },
-  {
-    "id": "7196828e3830f0d0",
-    "title": "Geron discontinues late-stage trial of blood cancer drug, shares plunge",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOelpUVXNNNEVvVWN4eFozdG1rV1ZJZGNHX2t3U3d1M1JuWHlBQlZ1c08yaHdpNnFuVDFfcFh6SklQanE1V3NjUllfLTR5LWR1bVZ3ZkpDSVlHOFRxdFk4aVV6OS1jNzJxX0VZNm83T3hpREU1UHhtakQ3YWJrTXRDNU03RExPZkt1ZnJ1U3BMRk5XdEpTSXFUbDRmWWdDWFRKUHdfRk9zVWF4UDhJMTFDRkdrM1FKNmIxOXlRdTdWUEdWVVU?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T15:08:49+00:00",
-    "fetched_at": "2026-11-01T22:27:45.757993+00:00"
-  },
-  {
-    "id": "14975773f35ecb1a",
-    "title": "PetroChina's Q3 net profit up 21.6% on year",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNW9BanVwTmNsQlgweTV2aWVSNlA3OWdkYkIwUHVEVlpBVjRGVFpvYkl0VzA3U2FGM2JmTFlWaWNaSU91b0Fxa0RRcFV4Nk1YYnZHcnVqWmd0d2g0NkM0MHc4aFVvNUhLUnlBTjBWZ0d4ZHZIc2M5RWUxOWh2bkF0dDlpenZTaXh3aV9uWF9Wb0dmdkU?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T12:25:00+00:00",
-    "fetched_at": "2026-11-01T22:27:45.758009+00:00"
   },
   {
     "id": "bc2c29ca248c4ba7",
@@ -7120,14 +6440,6 @@
     "fetched_at": "2026-11-03T08:02:10.779870+00:00"
   },
   {
-    "id": "813d8fad35245198",
-    "title": "Bank of Canada poised to hike key rate for first time in three years",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSkxiNlN6Z0ZGZHlEdXc2R09fa1ZTZGxBTTl4WUVUcFN1MTdYeEVfVE0xcFpOcUxaZ0U2VVdOVXRsdE0tSzdQcDFuOElWeE1IRjcyM1ZUd0VqcnJVdHIyaUdObEptUkQwT3NPTXBQWkx4VE5QbF9XRzBkWWhEVzFDM2lDQnpmVlhCcV9DQ3FxZVE0Qmd0bVlUS1A2azQ4Z0lUd0w2VnVWYjJzZw?oc=5",
-    "source": "Reuters — металлы",
-    "published": "2026-10-28T11:29:19+00:00",
-    "fetched_at": "2026-11-03T08:02:10.779888+00:00"
-  },
-  {
     "id": "582da2f92fa75ec1",
     "title": "Generic drugmaker Sandoz cuts sales outlook, shares fall",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYlVPbS1tUHRtY2RwMzF4VHRxY2hEeGo2dGhPd0JVcm9vWklxOTVteDFsdVQzdmRMWTV2cG5zUC1yUHBUeGVCY3NjUXNhY19BVHhyMkI5RTJ4Yy1OcV9YWTM3VWFfZmxpSXcySUFxdndhTzF4ZEVidjZxbmlPX25xS3lGNmdXYjNzcXg2R3FhYUg1ZTlhalNsTkoxR2x1NUcybm1YM2VOejlxRnl0M1ZmdjFEN2xaMVFpNjBreUM0d19OSVZ2UnlMRHJBWnp0MF84OGlEVjhn?oc=5",
@@ -7958,14 +7270,6 @@
     "source": "Металлоснабжение и сбыт",
     "published": "2026-10-30T09:44:53+00:00",
     "fetched_at": "2026-11-03T21:45:57.756383+00:00"
-  },
-  {
-    "id": "293633a836889af2",
-    "title": "\"Аэрофлот\" готов начинать работу над третьим контрактом на поставку МС-21",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1OZkxmSXMxaVV1N3JIMmlGSFNfZ0pybGM3RmcxZ2Rhd2JqU3k3ejc5QzdrM0g1TWRmY2FqR2dQZDRYUkNCSHRUQXpzNA?oc=5",
-    "source": "Металлоснабжение и сбыт",
-    "published": "2026-10-28T14:58:16+00:00",
-    "fetched_at": "2026-11-03T21:45:57.756396+00:00"
   },
   {
     "id": "71a0de2d17b17dde",
@@ -80270,5 +79574,173 @@
     "source": "Металлургия РФ — общее",
     "published": "2026-12-27T08:14:00+00:00",
     "fetched_at": "2026-12-27T11:23:09.990520+00:00"
+  },
+  {
+    "id": "75ccaf63ae66bbcd",
+    "title": "Новости за 27.12.2026",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nam9MLXIxcFNUQmNscGZNd3lsSmpTY1FYQ0RlcWhLRUwzV0RjRGxMSUk1ZEdqZDdtZjFjenNVRkh3UXlFbGFMR3JfQ0c4c2lRT3JiWm1XSnd6QQ?oc=5",
+    "source": "MetalDaily",
+    "published": "2026-12-27T10:11:53+00:00",
+    "fetched_at": "2026-12-27T17:27:58.117857+00:00"
+  },
+  {
+    "id": "9d25fd3336a5979b",
+    "title": "На Дальнем Востоке будут выпускать золотые слитки для населения",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fRXFyY3FwbUM5SGpFcDlqOXhfYkFVLTZzYjhJZXJtT0sxLXZVc2owY2JMY3NEcTNtZnBBcGdvNUVWd1V1RnRVSVZGeEdvazhJU0JDb2FSZTV0UQ?oc=5",
+    "source": "MetalDaily",
+    "published": "2026-12-27T10:11:56+00:00",
+    "fetched_at": "2026-12-27T17:27:58.117982+00:00"
+  },
+  {
+    "id": "087019dc086800f7",
+    "title": "Турция в ноябре снизила выплавку стали на 8,8%",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zbVhRcVlLejJjeUVyVkxPeTR4QW5hSEg1a216Uk5udnl1R1lRbVlHVjVkNFVBRzBRR2tvWGhfVmdESWVSeWpKdTVhQksyMFJEcXktSTBhV2JHQQ?oc=5",
+    "source": "MetalDaily",
+    "published": "2026-12-27T10:11:55+00:00",
+    "fetched_at": "2026-12-27T17:27:58.118015+00:00"
+  },
+  {
+    "id": "913b3f55dbe2ba57",
+    "title": "Canada's budget deficit over first seven months of 2026/27 at C$10.97 billion",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNFFyMF9Vbkw4U1Y5dmdWQ0VuMzdTMmZ6Y01TR21ha0ZvMzd0Vi1hSHJMdk9rcjJJVWF4N3EzSXNqZTJqb2ROTWpQRllESjRsZ2hZQngyZjdraFp0NEVuc24tdGtYdTllaGI2U19jdlhWREZKcFpra3pCbEJoRElFSEdaczg1WV93VUxUMW4ybUtTOTNsdzZwSGM0VnFzTVpmRFhhTXhPZXFWcDhrb3FEVTlKZkxiU05yQ1E?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-24T16:27:56+00:00",
+    "fetched_at": "2026-12-27T17:28:16.562595+00:00"
+  },
+  {
+    "id": "2ec232ec884eede5",
+    "title": "Uzbek president promises banking privatisations and IPOs in 2027",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcnNFcmxodzRtZnY2S05PU2MzWk5GVmIwTTEta3VlYUhUclg1dXdaaDNIekVoZzdzY2FSNmI4SElXOE9vX3FKY2V0dUNLbXp0Y2tKelpoOTlZcmVUVFozOEduaWhyS0RCaTZxaEF4VDFWMTNTMkZtRVVaaVNSM3poVmg2UTV0bm5nZGJHSlotTmZFWGVPUV9lUGo2eGhmQXc2SUZ4UHNld01XMkdBeEJCYVBn?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-25T11:09:43+00:00",
+    "fetched_at": "2026-12-27T17:28:16.562611+00:00"
+  },
+  {
+    "id": "e25aebee0acc51dd",
+    "title": "Wall St Week Ahead: Investors eye Fed minutes to close out volatile US stocks year",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-24T10:03:00+00:00",
+    "fetched_at": "2026-12-27T17:28:16.562630+00:00"
+  },
+  {
+    "id": "8d56c8b6394b9d49",
+    "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-24T23:40:00+00:00",
+    "fetched_at": "2026-12-27T17:28:16.562646+00:00"
+  },
+  {
+    "id": "0b1807ab85b24904",
+    "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-24T20:36:53+00:00",
+    "fetched_at": "2026-12-27T17:28:16.562667+00:00"
+  },
+  {
+    "id": "ecece97bbfef029e",
+    "title": "Vietnam warns of power shortages in 2027 as demand surges",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLTc5TWpPb0ZsNzhlc2YzR2NYZnBSMEdTZ2lUdWFoaENUY1NKM1dJS29veXd1cVo4RVlNa3h6QVFQRGsyeXRDdFVmZS1rVDZzUU84eGpvamhsUk1YZlFub3BoMXNCaThKOFN0U2dyN3Zabmw5QXgxQjkwOUVqOC1MZENNbHdKWDRxbUtiRTJTMC13NjNub3NsblZYUDdvbGM0X0E?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-24T08:53:44+00:00",
+    "fetched_at": "2026-12-27T17:28:16.562690+00:00"
+  },
+  {
+    "id": "dddd533690aa5388",
+    "title": "US weekly jobless claims unchanged at historically low levels",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdWk2a3h6T2FfLUVOMlVrOGpqY0VRSWVQMkFINXBaZm54bFFmUzZsc0JtOVV0Qi1PNXBocVVxOERIVjVpang4NlNYRDhqMWhmdGh1N0IwWkl3eWlOdjl4Mm9mUDB4bkY1bXpKdlRLam9BVURtZHVEeWJIbGtwcHk3alQzd0dCR2d5X0NlSjR5dEFhSVRMUTUwNEhBOG9Md21YWV9MOC1R?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-23T19:28:34+00:00",
+    "fetched_at": "2026-12-27T17:28:16.562700+00:00"
+  },
+  {
+    "id": "d0075c601b523a71",
+    "title": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnl2YkR5M0JHVzZZLUl5VjZPb1FPR3BnODJoREI4LXlyMmFpa2VTYnBSblNZZUVDUkhqUDljSkVkWnFJdzZybHc4ZTg0bTFFRUhGNmhTb0NBa09MX1RqR2hxNHBoZG9TelVmUWIyOGNnZ2psbUxUdkFtUTdNSTBVS2ctTzFKdnVGdVh1N0UyMDk2dHpUSFBVMEpFRGwtd2ZITFpLU2ZnN3dDVUYxT1BUazRqZEN2cjFwTFFPUm1wUUN3MlNR?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-23T20:49:50+00:00",
+    "fetched_at": "2026-12-27T17:28:16.562708+00:00"
+  },
+  {
+    "id": "70ae0a9be83240f8",
+    "title": "Japan eyes record $938 billion budget, limits borrowing on strong tax revenue",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTUpGcGl2eE12TDZ3MXltV1J5VUtzTmZDeFU0LWdvdlc2YkZ2R1hQU1dibjU5czVNRmZkbGo2Y1pkeFlvYWc0Ylhtd1RwWE5aaTVpOFQ5bk90cHZZVXhnR2dTaXRjX2Y0ckFITDRMOTkxc2JIcnNuQl9icmV2UlpTRzhxVF8tT3BXRU1sQ08tVEI1S2x2VVdYNFVvaHQxTGhSYWVHV3JQS0hoMXVXUHVMM0wtdDZPQQ?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-23T05:20:10+00:00",
+    "fetched_at": "2026-12-27T17:28:16.562732+00:00"
+  },
+  {
+    "id": "35593eb693f24a30",
+    "title": "BOJ agreed to keep raising rates, some want hike to neutral 'soon', October minutes show",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3BjZUQ5QUNwSTJ3ZVVnNVByYklQWHRfTkNSd3BfZllVVEkyODFOWXdreVcyNUVXYXllLUpFTngxa0lENXdrblVnV196N3U5WjVfLUtBTEc4SExLQ0FqSlR0a2Y4OXA4N1hqWUxLb0RPOHpVWXhUN1RKQkhSVlJkSmpveHdnNGZlUEZzUFpYM0FBMmVsQ19PMmNFVkN6WGlXNVdHUA?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-23T03:49:08+00:00",
+    "fetched_at": "2026-12-27T17:28:16.562791+00:00"
+  },
+  {
+    "id": "8c85e8be38c86a03",
+    "title": "Australia's central bank says policy needs to stay restrictive for a time",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQczBJTWlrMlA4eUFTWHpaVmtQanN0SE9NMV8zMzRaX2owNEtZa2xBOXBZNDRocHZBaHpfUTNiVHhqYkhKWW0yT1VSd3JkMHFIR29EVDUtM1pKV3c5N0NuNzVFZkJBLUYtNks4OWZzSGhkMlFsZklNU0JfZWlVZENKTnlKYmlENm5FR3BIRlFrbDNTc0NjX2Vrblc5MFhzckZhakdHLWlYZUQtZ1o2dF9xOFMzUTBVZERqc3c?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-22T04:37:00+00:00",
+    "fetched_at": "2026-12-27T17:28:16.562860+00:00"
+  },
+  {
+    "id": "74266dce80e629ce",
+    "title": "NY Fed survey finds wage needed to accept new job at record high",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLUY4Ym9VM1FQNWpueXRCZXlaSExORWRnbDJWaGdGMjVscG9iUlpKOHU1d2Q4QkowbTdtdUVZMm5ycWFvS0NyNzN2aWJRVXNwTXVfUmd5cWFHMXZVTDJHaS0xV2pJNTctMTYweEZwOE5wZlM4dmY2UldLc0Y2eDdoWnc0WTlBRy1DREViOGZoeWw5WXRqSldYeFpvanNhT1ZYVVgzMHhSS193aVEtdXc?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-21T18:29:58+00:00",
+    "fetched_at": "2026-12-27T17:28:16.562883+00:00"
+  },
+  {
+    "id": "4eb88dda1089c095",
+    "title": "Wall Street and oil gain as investors eye AI, inflation risks",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-21T22:23:37+00:00",
+    "fetched_at": "2026-12-27T17:28:16.562936+00:00"
+  },
+  {
+    "id": "1cb4cea0a550adfe",
+    "title": "China holds lending benchmarks in December for 19th successive month",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnBMeGNoMV9vMTNUYXNqWU1TQjZNSk5xYlZ5Ym1Pc3I1Z0pHTk94UldjSU1EYjAtMHAtTGw5OVY4N1FsWjBRMFJ6bW9scTNKendIclB6TXJOTGh1NVZLZ2lBUUIzMGhEUkdxVWxCNXFYaU16dzMzVFRjLUQ4V0w4cUpfdVlRMTU2azFkdjM5ZVZnVE45RmMtaXpsLTlSNXR0bjBvSXY0emstWmhmY2dF?oc=5",
+    "source": "Reuters — металлы",
+    "published": "2026-12-21T01:15:00+00:00",
+    "fetched_at": "2026-12-27T17:28:16.562948+00:00"
+  },
+  {
+    "id": "dc8a1cfa1b49a3d6",
+    "title": "Металлургия Украины на грани исчезновения: почему отрасли нужен мир с Россией",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOamVibXh3ejM3X1hMYWltVGc2bmRtRUN6azhrZWtSSTZXS0NlSlNfQnYxYjN4ZGhBOXRZRk8wZURtVXlBTFJKaTB1V25MNHZJM3UzMUFnalhXcDJFOG8wY3UwUUNuQWRHOUZkNFJqUk5WcWtMQUswSW1La1dkSU00dVBpNWp1NVRuZkNTV0tMWEFMaVMxczZIZklpOEZ2NFU?oc=5",
+    "source": "Металлургия РФ — общее",
+    "published": "2026-12-27T12:23:06+00:00",
+    "fetched_at": "2026-12-27T17:28:20.236385+00:00"
+  },
+  {
+    "id": "cf7deec1b7e8417d",
+    "title": "Торговый дом ММК нацелен на расширение присутствия на рынке металлов (видеоинтервью)",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zRTZ5a1VjZDYyal9keTBUaWZHVW9zako3LVpXLUVWMzNXdGg2XzJrbXBzUUVuWmRmTzhWdjlKSEZKNmRsQUFRbW5QdUlTM2x6WklubUtVZXJsakJScXRn?oc=5",
+    "source": "Цены и рынок металлов",
+    "published": "2026-12-27T05:31:38+00:00",
+    "fetched_at": "2026-12-27T17:28:20.736712+00:00"
+  },
+  {
+    "id": "8f89bc0028761f5b",
+    "title": "29-я Международная конференция «Российский рынок металлов-2026»",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JOFRDR0ZPWkg5UU1jTEw4SW12dFc0U180TjRVVWV6NElrcFE4Z3A4WnU2c0JYWGgzckFwZ0VKckJ0UDNMNF9CTEN0SlpYYjgyR3NEeTdQMFM5QTlvbzhJ?oc=5",
+    "source": "Цены и рынок металлов",
+    "published": "2026-12-18T01:15:23+00:00",
+    "fetched_at": "2026-12-27T17:28:20.736734+00:00"
+  },
+  {
+    "id": "9e4759e1eed44fc9",
+    "title": "Цены на металл могут упасть",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2cXM3UlJ6UTR1YVJ4MkZGUTJyeE0wa2Jnak5kWXdXcHhoMEJhWXI2N1ZLQUJUZmlzYzc2NmdjcWJrOXJXUTdkWmxsU29pOVdha09BZFZqRWhPRGNOZUk4Z1FMcmc0WTh6TEY5SkNUNDh4ZjJ1TXc?oc=5",
+    "source": "Цены и рынок металлов",
+    "published": "2026-12-24T13:17:13+00:00",
+    "fetched_at": "2026-12-27T17:28:20.736986+00:00"
   }
 ]
